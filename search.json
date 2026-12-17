@@ -1,17 +1,10 @@
 [
   {
-    "objectID": "thank-you.html",
-    "href": "thank-you.html",
-    "title": "Thank You",
+    "objectID": "docs/RPH2026/index.html",
+    "href": "docs/RPH2026/index.html",
+    "title": "R/Pharma Virtual 2026",
     "section": "",
-    "text": "🎉 Thank You!\n    Your message has been sent successfully.\n    Back to Home"
-  },
-  {
-    "objectID": "license.html",
-    "href": "license.html",
-    "title": "Open Source License",
-    "section": "",
-    "text": "The theme of this website is based on the permisively licensed Quarto website https://github.com/quarto-dev/.\nAny additional content beyond the initial forked website theme unique to Open Source in Pharma is licenced under an MIT licence, copyrighted by Open Source in Pharma."
+    "text": "The ninth R/Pharma conference has wrapped up. Four days of workshops (24 workshops plus a hackathon) and two days of conference presentations across Europe/US and APAC time zones. A huge thank you to all the workshop and conference presenters.\nConference presentation and workshop recordings are now available on the R/Pharma YouTube channel! Below are playlists for the different conference tracks:\n\nEurope/US Conference Day 1 Talks\nEurope/US Conference Day 2 Talks\nAsia Pacific Conference Day 1 Talks\nAsia Pacific Conference Day 2 Talks\nOn-Demand Talks\nWorkshops"
   },
   {
     "objectID": "docs/events/index.html",
@@ -35,11 +28,11 @@
     "text": "Resources mentioned in the Hangout\n\nExample Shiny application used in this session https://github.com/rinpharma/hangouts/tree/main/shiny-otel\nOpenTelmetry with Shiny article https://shiny.posit.co/r/articles/improve/opentelemetry/\n{otelsdk} vignette on collecting telemetry data https://otelsdk.r-lib.org/reference/collecting.html\nLogfire https://logfire-us.pydantic.dev\nOtel Desktop Viewer https://github.com/CtrlSpice/otel-desktop-viewer"
   },
   {
-    "objectID": "docs/hangout/recordings/package_management/index.html#resources-mentioned-in-the-hangout",
-    "href": "docs/hangout/recordings/package_management/index.html#resources-mentioned-in-the-hangout",
-    "title": "Package Management in R",
+    "objectID": "docs/hangout/recordings/pointblank/index.html#resources-mentioned-in-the-hangout",
+    "href": "docs/hangout/recordings/pointblank/index.html#resources-mentioned-in-the-hangout",
+    "title": "Pointblank, GT, and Great Docs: A Tour Across R and Python",
     "section": "Resources mentioned in the Hangout",
-    "text": "Resources mentioned in the Hangout\n\nrig: The R installation manager https://github.com/r-lib/rig?tab=readme-ov-file#id-macos-installer\nPractical {renv} (Shannon Pileggi) https://www.youtube.com/watch?v=l01u7Ue9pIQ\nrenv: Project environments for R https://rstudio.github.io/renv/index.html\n\nFAQ https://rstudio.github.io/renv/articles/faq.html\nIntroduction to {renv} https://rstudio.github.io/renv/articles/renv.html\nUsing {renv} with Docker https://rstudio.github.io/renv/articles/docker.html\n\nrv: A declarative R package manager https://a2-ai.github.io/rv-docs\nPharmaverse examples https://pharmaverse.github.io/examples\nThe R-Podcast Episode 32: RStudio’s Big Move and Kevin Ushey https://r-podcast.org/032-rsconf2020-part1/"
+    "text": "Resources mentioned in the Hangout\n\nPointblank: Data Validation and Organization of Metadata for Local and Remote Tables\n\nR version: https://rstudio.github.io/pointblank/\nPython version: https://posit-dev.github.io/pointblank/\n\nPointblank examples for CDISC data:\n\nClinical Data Standards: https://posit-dev.github.io/pointblank/user-guide/metadata-import/cdisc-validation.html\nSubmission Conformance: https://posit-dev.github.io/pointblank/user-guide/metadata-import/cdisc-submission-conformance.html\n\nwatcher: Watch the file system for changes https://watcher.r-lib.org/\nGT: Easily Create Presentation-Ready Display Tables https://gt.rstudio.com/\nGreat Tables (Python) https://posit-dev.github.io/great-tables/\nCreating Effective Display Tables with the gt Package: https://rich-iannone.github.io/gt-effective-display-tables\nGreat Docs: Documentation sites for Python packages https://posit-dev.github.io/great-docs/\nGreat Docs Terminal Recordings guide https://posit-dev.github.io/great-docs/user-guide/terminal-recordings.html"
   },
   {
     "objectID": "docs/hangout/recordings/ards/index.html#resources-mentioned-in-the-hangout",
@@ -49,25 +42,32 @@
     "text": "Resources mentioned in the Hangout\n\n{gtsummary} https://www.danieldsjoberg.com/gtsummary/\nARDS + AI: Building the Future of Clinical Reporting with {gtsummary} and {cards} BBSW 2025 workshop materials https://www.danieldsjoberg.com/BBSW-gtsummary-ARD-2025/\nAnalysis Results Datasets Onboarding https://www.danieldsjoberg.com/ARD-onboarding/\n{cards} https://insightsengineering.github.io/cards/\n{cardx} https://pharmaverse.github.io/cardx/latest-tag/"
   },
   {
-    "objectID": "docs/hangout/recordings/shinymcp/index.html#resources-mentioned-in-the-hangout",
-    "href": "docs/hangout/recordings/shinymcp/index.html#resources-mentioned-in-the-hangout",
-    "title": "Shiny components as building blocks for AI agents",
+    "objectID": "docs/hangout/recordings/rep_nix/index.html#resources-mentioned-in-the-hangout",
+    "href": "docs/hangout/recordings/rep_nix/index.html#resources-mentioned-in-the-hangout",
+    "title": "Reproducible Data Science with Nix",
     "section": "Resources mentioned in the Hangout",
-    "text": "Resources mentioned in the Hangout\n\nPresentation materials: https://github.com/JamesHWade/shinymcp/tree/main/inst/examples/rpharma-hangout\n{shinymcp}: https://jameshwade.github.io/shinymcp\nBackground blog post on {shinymcp}: https://jameshwade.com/posts/2026-02-21_shinymcp.html\n{dsprrr}: https://jameshwade.github.io/dsprrr\nGEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning https://arxiv.org/abs/2507.19457\n{deputy}: https://jameshwade.github.io/deputy"
+    "text": "Resources mentioned in the Hangout\n\nSession slides https://b-rodrigues.github.io/repro_r_pharma/ and accompanying GitHub repository https://github.com/b-rodrigues/repro_r_pharma/tree/main\n{rix} documentation https://docs.ropensci.org/rix/index.html\n{rixpress} documentation https://b-rodrigues.github.io/rixpress/\nT language https://tstats-project.org/index.html"
   },
   {
-    "objectID": "docs/hangout/guests/index.html",
-    "href": "docs/hangout/guests/index.html",
-    "title": "Guests of the R/Pharma Hangouts",
-    "section": "",
-    "text": "Daniel Sjoberg\n\n\nData Scientist\n\n\n\n\n\n\n\n\n\n\nRich Iannone\n\n\nSenior Software Engineer\n\n\n\n\n\n\n\n\n\n\nJames Wade\n\n\nSenior Research Scientist\n\n\n\n\n\n\n\n\n\n\nBruno Rodrigues\n\n\nStatistician\n\n\n\n\n\n\n\n\n\n\nBarret Schloerke\n\n\nSoftware Engineer\n\n\n\n\n\n\n\n\n\n\nShannon Pileggi\n\n\nAssociate Director, Data Science\n\n\n\n\n\n\n\n\n\n\nDevin Pastoor\n\n\nChief Technology & Product Officer\n\n\n\n\n\n\n\n\n\n\nKevin Ushey\n\n\nSoftware Engineer\n\n\n\n\n\nNo matching items"
+    "objectID": "docs/hangout/recordings/rep_nix/index.html#additional-examples",
+    "href": "docs/hangout/recordings/rep_nix/index.html#additional-examples",
+    "title": "Reproducible Data Science with Nix",
+    "section": "Additional Examples",
+    "text": "Additional Examples\nVisit the repositories below to see two additional showcases of Nix for reproducible data science:\n\nrinpharma/demo_rix: Using {rix} to manage R dependencies for Pharmaverse example R scripts.\nrinpharma/demo_t_workflow: Using the T language to run a clinical simulation pipeline originally created with the {targets} package."
   },
   {
-    "objectID": "docs/hangout/guests/dsjoberg/index.html",
-    "href": "docs/hangout/guests/dsjoberg/index.html",
-    "title": "Daniel Sjoberg",
+    "objectID": "docs/hangout/upcoming/index.html",
+    "href": "docs/hangout/upcoming/index.html",
+    "title": "Upcoming R/Pharma Hangouts",
     "section": "",
-    "text": "Daniel Sjoberg is a data scientist, biostatistician, and open-source developer serving as an executive director at Kardigan. Previously he was a Senior Principal Data Scientist at Genentech/Roche, as well as a Lead Data Science Manager at the Prostate Cancer Clinical Trials Consortium, and a Senior Biostatistician at Memorial Sloan Kettering Cancer Center in New York City. Daniel is an avid R package developer. His research interests include adaptive methods in clinical trials, precision medicine, predictive modeling, and prostate cancer screening methods. In his free time, Daniel enjoys baking, going to the beach, and running."
+    "text": "Each month R/Pharma brings you a live Hangout featuring key innovators across the world of open source and life sciences.\nJoin us for upcoming R/Pharma Hangouts, and check out our recordings to catch up on past events. Use the recordings RSS feed in your favorite RSS application to be notified when recordings are available.\nKeep up to date with LinkedIn events and announcements for each Hangout and, if you have a topic or guest you’d like to see featured, please reach out to us at info@rinpharma.com or via our contact form.\n\n\n\n\n\nDate\nTitle\nGuests\nRecording\n\n\n\n\n2026-03-17\nPackage Management\nDevin Pastoor, Shannon Pileggi & Kevin Ushey\nRecording\n\n\n2026-04-21\nOpen Telemetry\nBarret Schloerke\nRecording\n\n\n2026-05-19\nContainers (Nix) and Reproducibility\nBruno Rodrigues\nRecording\n\n\n2026-06-16\nShinyMCP\nJames Wade\nRecording\n\n\n2026-07-21\npointblank\nRich Iannone\nRecording\n\n\n2026-08-18\nARD and ARS\nDaniel Sjoberg\nRecording\n\n\n2026-12-17\nBehavior-Driven Development\nBrian Repko\nRecording"
+  },
+  {
+    "objectID": "docs/hangout/guests/kushey/index.html",
+    "href": "docs/hangout/guests/kushey/index.html",
+    "title": "Kevin Ushey",
+    "section": "",
+    "text": "Kevin Ushey is a software engineer at Posit, and previously worked as as a statistical programmer at the rglab within the Fred Hutchinson Cancer Research Center. Kevin is a tool builder – he enjoys developing computational tools that help researchers and scientists to achieve their analytic goals.\nKevin completed his MSc in Statistics at the University of British Columbia, under the supervision of Jenny Bryan. His thesis involved the study of gene-gene and gene-Rx interaction effects, and statistical assessment of these epistatic effects in yeast growth curves."
   },
   {
     "objectID": "docs/hangout/guests/bschloerke/index.html",
@@ -77,60 +77,88 @@
     "text": "Barret Schloerke is a software engineer on the Shiny development team at Posit. Barret received his PhD in Statistics from Purdue University specializing in large data visualization under the direction of Dr. Ryan Hafen and Dr. William Cleveland. Barret works on many different parts of the Shiny ecosystem including core packages like reactlog, shinytest, and shinyloadtest, as well as non-Shiny packages plumber, gt, and leaflet."
   },
   {
-    "objectID": "docs/hangout/guests/riannone/index.html",
-    "href": "docs/hangout/guests/riannone/index.html",
-    "title": "Rich Iannone",
+    "objectID": "docs/hangout/guests/spileggi/index.html",
+    "href": "docs/hangout/guests/spileggi/index.html",
+    "title": "Shannon Pileggi",
     "section": "",
-    "text": "Rich Iannone is a Senior Software Engineer at Posit. His background is in programming, data analysis, and data visualization. Much of his current software engineering work on Python and R packages is intended to make working with data easier. He truly believes that with the right approach, tools like these can be both powerful and easy to use."
+    "text": "Shannon Pileggi (she/her) is an Associate Directory of Data Science at The Prostate Cancer Clinical Trials Consortium, an occasional blogger, a frequent workshop instructor, and a member of the R-Ladies Leadership team. She enjoys automating data wrangling and data outputs, and making both data insights and learning new material digestible."
   },
   {
-    "objectID": "docs/hangout/upcoming/index.html",
-    "href": "docs/hangout/upcoming/index.html",
-    "title": "Upcoming R/Pharma Hangouts",
+    "objectID": "docs/hangout/guests/brepko/index.html",
+    "href": "docs/hangout/guests/brepko/index.html",
+    "title": "Brian Repko",
     "section": "",
-    "text": "Each month R/Pharma brings you a live Hangout featuring key innovators across the world of open source and life sciences.\nJoin us for upcoming R/Pharma Hangouts, and check out our recordings to catch up on past events. Use the recordings RSS feed in your favorite RSS application to be notified when recordings are available.\nKeep up to date with LinkedIn events and announcements for each Hangout and, if you have a topic or guest you’d like to see featured, please reach out to us at info@rinpharma.com or via our contact form.\n\n\n\n\n\nDate\nTitle\nGuests\nRecording\n\n\n\n\n2026-03-17\nPackage Management\nDevin Pastoor, Shannon Pileggi & Kevin Ushey\nRecording\n\n\n2026-04-21\nOpen Telemetry\nBarret Schloerke\nRecording\n\n\n2026-05-19\nContainers (Nix) and Reproducibility\nBruno Rodrigues\nRecording\n\n\n2026-06-16\nShinyMCP\nJames Wade\nRecording\n\n\n2026-07-21\npointblank\nRich Iannone\nRecording\n\n\n2026-08-18\nARD and ARS\nDaniel Sjoberg\nRecording\n\n\nto be determined\nBehavior-Driven Development\nBrian Repko & Jacub Sobolewski"
+    "text": "Brian Repko is a software engineer based in Minnesota with a long-standing passion for bioinformatics. Earlier in his career he ran his own software consulting company, contributed to the JBehave behavior-driven development framework for Java, and developed training curriculum to help organizations adopt the methodology. Brian later joined Novartis, relocating to Switzerland and spending several years on the oncology data science team, where he began working with R. After returning to Minnesota, he moved to the translational side and was responsible for the software supporting the sequencing lab for patients on Novartis clinical trials. Now retired, Brian continues to explore how behavior-driven and specification-driven development can improve R package validation and the quality of AI-assisted software in the life sciences."
   },
   {
-    "objectID": "docs/people/index.html",
-    "href": "docs/people/index.html",
-    "title": "People",
+    "objectID": "docs/hangout/guests/jwade/index.html",
+    "href": "docs/hangout/guests/jwade/index.html",
+    "title": "James Wade",
     "section": "",
-    "text": "R/Pharma is a volunteer organization. All the people listed below donate their time, energy and effort to put on great events for the community for free."
+    "text": "James Wade is a Senior Research Scientist in Core R&D at Dow, where he works on digital transformation efforts at the intersection of chemistry, data science, and AI. His work focuses on applying machine learning and generative AI to accelerate R&D workflows, including predictive modeling, automated reporting, and deployment of agentic tools."
   },
   {
-    "objectID": "docs/people/index.html#europe-us-organizing-team",
-    "href": "docs/people/index.html#europe-us-organizing-team",
-    "title": "People",
-    "section": "Europe / US Organizing Team",
-    "text": "Europe / US Organizing Team\n\n\n\nNatalia Andriychuk\n\n\n\n\n\nGilead\n\n\n\n\n\n\n\n\nPaulo Bargo\n\n\n\n\n\nRevalia\n\n\n\n\n\n\n\n\nJames Black\n\n\n\n\n\nNovartis\n\n\n\n\n\n\n\n\n\nMichael Blanks\n\n\n\n\n\nExelixis\n\n\n\n\n\n\n\n\nPhil Bowsher\n\n\n\n\n\nPosit\n\n\n\n\n\n\n\n\n\nAnna Giczewska\n\n\n\n\n\nDuke\n\n\n\n\n\n\n\n\nShannon Haughton\n\n\n\n\n\nGlaxosmithkline\n\n\n\n\n\n\n\n\nKatie Igartua\n\n\n\n\n\nTempus\n\n\n\n\n\n\n\n\nNing Leng\n\n\n\n\n\nAbbvie\n\n\n\n\n\n\n\n\n\nHarvey Lieberman\n\n\n\n\n\nNovartis\n\n\n\n\n\n\n\n\n\nMelvin Munsaka\n\n\n\n\n\nAbbVie\n\n\n\n\n\n\n\n\nSatish Murthy\n\n\n\n\n\nJanssen\n\n\n\n\n\n\n\n\nEric Nantz\n\n\n\n\n\nEli Lilly\n\n\n\n\n\n\n\n\n\nSam Parmar\n\n\n\n\n\nPfizer\n\n\n\n\n\n\n\n\n\nRita Pecuch\n\n\n\n\n\nTakeda\n\n\n\n\n\n\n\n\n\nVictoria Prince\n\n\n\n\n\nTakeda\n\n\n\n\n\n\n\n\nElena Rantou\n\n\n\n\n\nFDA\n\n\n\n\n\n\n\n\nPaul Schuette\n\n\n\n\n\nFDA\n\n\n\n\n\n\n\n\nJonathan Tisack\n\n\n\n\n\nAmgen\n\n\n\n\n\n\n\n\nJared Woolfolk\n\n\n\n\n\nGenmab"
-  },
-  {
-    "objectID": "docs/people/index.html#apac-organizing-team",
-    "href": "docs/people/index.html#apac-organizing-team",
-    "title": "People",
-    "section": "APAC Organizing Team",
-    "text": "APAC Organizing Team\n\n\n\nDaniel Sabanés Bové\n\n\n\n\n\nRCONIS\n\n\n\n\n\n\n\n\n\nJonathan Carroll\n\n\n\n\n\nIrregularly Scheduled Programming\n\n\n\n\n\n\n\n\n\nYanli Chang\n\n\n\n\n\nJohnson & Johnson\n\n\n\n\n\n\n\n\nYuichi Nakajima\n\n\n\n\n\nGlaxoSmithkline K.K.\n\n\n\n\n\n\n\n\nXiaolin Song\n\n\n\n\n\nTakeda\n\n\n\n\n\n\n\n\n\nSteven Ting\n\n\n\n\n\nCytel\n\n\n\n\n\n\n\n\nFrank Yang\n\n\n\n\n\nCIMS Global\n\n\n\n\n\n\n\n\nJoe Zhu\n\n\n\n\n\nRoche"
-  },
-  {
-    "objectID": "docs/people/index.html#ex-organizing-committee-members",
-    "href": "docs/people/index.html#ex-organizing-committee-members",
-    "title": "People",
-    "section": "Ex-Organizing Committee Members",
-    "text": "Ex-Organizing Committee Members\nWe are grateful for the hard work and dedication of ex-committtee members.\n\n\nSmitha Ankinakatte (Syncorp Health Pvt Ltd)\nBella Feng (EQRx)\nEllis Hughes (GlaxoSmithKline)\nJoanna Moćko-Łazarewicz (Appsilon)\nHarshal Khanolkar (Novo Nordisk)\nReinhold Koch (Roche / Genentech)\nEdward Lauzier (Merck)\nMichael Lawrence (Roche / Genentech)\nMin Lee (Amgen)\nMaya Malepati (Procogia)\nJuliane Manitz (EMD Serono)\nDaniella Mark (Procogia)\nJenna Reps (Johnson & Johnson)\nEric Simms (Glaxosmithkline)\nJohn Sims (Pfizer)\nVolha Tryputsen (Janssen)\nJeremy Wildfire (Gilead)\nAudrey Yeo (Roche / Genentech)"
-  },
-  {
-    "objectID": "docs/support/index.html",
-    "href": "docs/support/index.html",
-    "title": "R/Pharma Support",
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About this website",
     "section": "",
-    "text": "R/Pharma is fortunate to have the support of many amazing organizations over the years. We would like to thank the following for all their financial support:\n\n\nAbbvie\nB2S\nBeigene\nBiogen\nGilead\nHarvard\nJ&J\nMerck\nMetrum Research Group\nPfizer\nPosit\nRoche"
+    "text": "Visit the Overview tab to learn more about R/Pharma."
   },
   {
-    "objectID": "contact-page-old.html",
-    "href": "contact-page-old.html",
-    "title": "Contact Us",
+    "objectID": "about.html#overview",
+    "href": "about.html#overview",
+    "title": "About this website",
     "section": "",
-    "text": "Name\n      \n    \n\n    \n      Email\n      \n    \n\n    \n      Message\n      \n    \n\n    \n    \n      Leave this field blank\n      \n    \n\n    \n      Send Message\n    \n\n    \n    \n    \n    \n    \n  \n\n  \n  \n    \n      Submitting...\n    \n    Submitting your message..."
+    "text": "Visit the Overview tab to learn more about R/Pharma."
+  },
+  {
+    "objectID": "about.html#people",
+    "href": "about.html#people",
+    "title": "About this website",
+    "section": "People",
+    "text": "People\nVisit the people tab to learn about who is involved."
+  },
+  {
+    "objectID": "about.html#conference",
+    "href": "about.html#conference",
+    "title": "About this website",
+    "section": "Conference",
+    "text": "Conference\nVisit the conference tab to find out about the R/Pharma conferences and events."
+  },
+  {
+    "objectID": "about.html#summit",
+    "href": "about.html#summit",
+    "title": "About this website",
+    "section": "Summit",
+    "text": "Summit\nVisit the summit tab to learn about the face-to-face summits."
+  },
+  {
+    "objectID": "about.html#blog",
+    "href": "about.html#blog",
+    "title": "About this website",
+    "section": "Blog",
+    "text": "Blog\nVisit the blog tab to keep up to date with R/Pharma."
+  },
+  {
+    "objectID": "about.html#support",
+    "href": "about.html#support",
+    "title": "About this website",
+    "section": "Support",
+    "text": "Support\nVisit the support tab find out about R/Pharma supporters."
+  },
+  {
+    "objectID": "terms.html",
+    "href": "terms.html",
+    "title": "Terms and Conditions",
+    "section": "",
+    "text": "Open Source in Pharma and R/Pharma put on events by passionate volunteers.\nBy registering for our events you agree that Open Source in Pharma and R/Pharma assume no responsibility, and any costs, annoyances or catastrophic events incurred due to attending our events are yours and yours alone.\nAt in-person events we may take some photos, audio or video recordings. While participating in the group activities, your photo may be taken and be posted on the group website. It is your responsibility to inform others if you do not wish to be photographed and inform us if any of your photos to be removed. Please do not take recordings of other participants without their permission. At both in-person and virtual events we record presentations to be shared with attendees. Please let us know if you are a presenter and you prefer not to have your talk recorded. Attendees are not permitted to record information at Open Source in Pharma and R/Pharma without written permission.\nPlease don’t share content from Open Source in Pharma or R/Pharma unless you have permission to do so.\nTickets to Open Source in Pharma and R/Pharma events cannot be transferred or exchanged without permission of the Organizing Committee. In the unlikely occurrence that an Open Source in Pharma or R/Pharma event is cancelled or postponed due to circumstances beyond our control, we cannot be held responsible for any costs incurred by the event attendee.\nSpeakers are subject to change and we do not guarantee that any specific speakers or participants will appear at Open Source in Pharma and R/Pharma events. However, we will always try to find a suitable replacement if one of our key speakers or participants is unable to attend. Views expressed by speakers at our events may not be the views of Open Source in Pharma or R/Pharma.\nEvent materials are provided on an “as is” basis and Open Source in Pharma and R/Pharma make no warranty regarding the accuracy or completeness of those materials.\n\n\nDiversity\nOpen Source in Pharma and R/Pharma are dedicated to providing harassment-free conference experiences for everyone regardless of gender, sexual orientation, disability or any feature that distinguishes human beings.\n\n\nPolicy Statement of the R/Pharma Conference and other events hosted by Open Source in Pharma\nThe purpose of the R/Pharma conference is to foster discussion on the use of R in the pharmaceutical industry. R/Pharma is not, and hopefully never will be a commercially oriented meeting. As such, we do not accept administrative responsibility for distributing commercial materials, nor do we allow vendors to participate in the meeting in any role other than as scientists/practitioners interested in learning or discussing the application of R in Pharma. All attendees are requested to adhere to the spirit of this policy. Please don’t spam attendees.\n\n\nTerms\nThe majority of R/Pharma events are free and come with ABSOLUTELY NO WARRANTY. YOUR PARTICIPATION IS AT YOUR SOLE AND EXCLUSIVE RISK. By accepting the invitation to attend and registering a ticket, you freely and voluntarily assume all risks. You also agree not to hold organizers responsible for their negligence in connection with the conference or Content or events.\nOpen Source in Pharma and R/Pharma assume no responsibility for any costs (e.g. travel) in any circumstance, examples including if the conference is cancelled, or named speakers are unable to attend.\nYou agree to indemnify, defend, and hold Open Source in Pharma and R/Pharma and all parites and its subsidiaries, affiliates, officers, directors, agents, co-branders or other partners, employees, and representatives harmless from and against any and all claims, damages, losses, costs or expenses (including reasonable attorneys’ fees and disbursements) which arise directly or indirectly out of or from (i) your breach of this Agreement, (ii) any allegation that any materials that you submit to R/Pharma or present (e.g., conference, github, website) infringe or otherwise violate the copyright, trade secret, trademark or other intellectual property rights of a third party, and (iii) your access or use of the Sites and/or the Services.\nNOTWITHSTANDING ANYTHING TO THE CONTRARY HEREIN, TO THE FULLEST EXTENT ALLOWED BY LAW, YOU AGREE TO WAIVE, DISCHARGE CLAIMS, RELEASE All Parties FROM ALL LIABILITY AND INDEMNIFY AND HOLD HARMLESS ORGANIZERS, HOSTS, SUBSIDIARIES, AFFILIATES, OFFICERS, AGENTS, VOLUNTEERS AND OTHER PARTNERS AND EMPLOYEES, FROM ANY AND ALL LIABILITY ON ACCOUNT OF, OR IN ANY WAY RESULTING FROM INJURIES AND DAMAGES IN ANY WAY CONNECTED WITH ANY EVENTS OR ACTIVITIES.\n\n\nNotes\nNo confidential information should be disclosed at meetings and no warranty of confidentiality is made by the event organizers. Audio Recordings of events may be taken by event organizers and general content may be used in discussion postings or meeting highlights on our website, github or used elsewhere. Attendees of events acknowledge this content may be shared and release the event organizers to use this content freely. Audio or video recordings of events by attendees are prohibited. We will not share information if you request we do not do so.\n\n\nCloud Software Terms\nWe use, or have used, several cloud services to manage Open Source in Pharma and R/Pharma events including AddEvent, Credly, EventBrite, GitHub, Hopin (now Ring Central), Posit, Sessionize, Slido and Zoom. Please refer to the terms and conditions of these sites.\nWe expect you to provide your full name and email address for our events. You may have to register with one or more of the platforms listed above to use their services."
+  },
+  {
+    "objectID": "license.html",
+    "href": "license.html",
+    "title": "Open Source License",
+    "section": "",
+    "text": "The theme of this website is based on the permisively licensed Quarto website https://github.com/quarto-dev/.\nAny additional content beyond the initial forked website theme unique to Open Source in Pharma is licenced under an MIT licence, copyrighted by Open Source in Pharma."
   },
   {
     "objectID": "privacy.html",
@@ -182,11 +210,18 @@
     "text": "Information From Cookies\nOur third-party providers use cookies to automatically collect and record information about your usage and browsing activities on their sites. We may use third-party analytics tools such as Google Analytics."
   },
   {
-    "objectID": "terms.html",
-    "href": "terms.html",
-    "title": "Terms and Conditions",
+    "objectID": "thank-you.html",
+    "href": "thank-you.html",
+    "title": "Thank You",
     "section": "",
-    "text": "Open Source in Pharma and R/Pharma put on events by passionate volunteers.\nBy registering for our events you agree that Open Source in Pharma and R/Pharma assume no responsibility, and any costs, annoyances or catastrophic events incurred due to attending our events are yours and yours alone.\nAt in-person events we may take some photos, audio or video recordings. While participating in the group activities, your photo may be taken and be posted on the group website. It is your responsibility to inform others if you do not wish to be photographed and inform us if any of your photos to be removed. Please do not take recordings of other participants without their permission. At both in-person and virtual events we record presentations to be shared with attendees. Please let us know if you are a presenter and you prefer not to have your talk recorded. Attendees are not permitted to record information at Open Source in Pharma and R/Pharma without written permission.\nPlease don’t share content from Open Source in Pharma or R/Pharma unless you have permission to do so.\nTickets to Open Source in Pharma and R/Pharma events cannot be transferred or exchanged without permission of the Organizing Committee. In the unlikely occurrence that an Open Source in Pharma or R/Pharma event is cancelled or postponed due to circumstances beyond our control, we cannot be held responsible for any costs incurred by the event attendee.\nSpeakers are subject to change and we do not guarantee that any specific speakers or participants will appear at Open Source in Pharma and R/Pharma events. However, we will always try to find a suitable replacement if one of our key speakers or participants is unable to attend. Views expressed by speakers at our events may not be the views of Open Source in Pharma or R/Pharma.\nEvent materials are provided on an “as is” basis and Open Source in Pharma and R/Pharma make no warranty regarding the accuracy or completeness of those materials.\n\n\nDiversity\nOpen Source in Pharma and R/Pharma are dedicated to providing harassment-free conference experiences for everyone regardless of gender, sexual orientation, disability or any feature that distinguishes human beings.\n\n\nPolicy Statement of the R/Pharma Conference and other events hosted by Open Source in Pharma\nThe purpose of the R/Pharma conference is to foster discussion on the use of R in the pharmaceutical industry. R/Pharma is not, and hopefully never will be a commercially oriented meeting. As such, we do not accept administrative responsibility for distributing commercial materials, nor do we allow vendors to participate in the meeting in any role other than as scientists/practitioners interested in learning or discussing the application of R in Pharma. All attendees are requested to adhere to the spirit of this policy. Please don’t spam attendees.\n\n\nTerms\nThe majority of R/Pharma events are free and come with ABSOLUTELY NO WARRANTY. YOUR PARTICIPATION IS AT YOUR SOLE AND EXCLUSIVE RISK. By accepting the invitation to attend and registering a ticket, you freely and voluntarily assume all risks. You also agree not to hold organizers responsible for their negligence in connection with the conference or Content or events.\nOpen Source in Pharma and R/Pharma assume no responsibility for any costs (e.g. travel) in any circumstance, examples including if the conference is cancelled, or named speakers are unable to attend.\nYou agree to indemnify, defend, and hold Open Source in Pharma and R/Pharma and all parites and its subsidiaries, affiliates, officers, directors, agents, co-branders or other partners, employees, and representatives harmless from and against any and all claims, damages, losses, costs or expenses (including reasonable attorneys’ fees and disbursements) which arise directly or indirectly out of or from (i) your breach of this Agreement, (ii) any allegation that any materials that you submit to R/Pharma or present (e.g., conference, github, website) infringe or otherwise violate the copyright, trade secret, trademark or other intellectual property rights of a third party, and (iii) your access or use of the Sites and/or the Services.\nNOTWITHSTANDING ANYTHING TO THE CONTRARY HEREIN, TO THE FULLEST EXTENT ALLOWED BY LAW, YOU AGREE TO WAIVE, DISCHARGE CLAIMS, RELEASE All Parties FROM ALL LIABILITY AND INDEMNIFY AND HOLD HARMLESS ORGANIZERS, HOSTS, SUBSIDIARIES, AFFILIATES, OFFICERS, AGENTS, VOLUNTEERS AND OTHER PARTNERS AND EMPLOYEES, FROM ANY AND ALL LIABILITY ON ACCOUNT OF, OR IN ANY WAY RESULTING FROM INJURIES AND DAMAGES IN ANY WAY CONNECTED WITH ANY EVENTS OR ACTIVITIES.\n\n\nNotes\nNo confidential information should be disclosed at meetings and no warranty of confidentiality is made by the event organizers. Audio Recordings of events may be taken by event organizers and general content may be used in discussion postings or meeting highlights on our website, github or used elsewhere. Attendees of events acknowledge this content may be shared and release the event organizers to use this content freely. Audio or video recordings of events by attendees are prohibited. We will not share information if you request we do not do so.\n\n\nCloud Software Terms\nWe use, or have used, several cloud services to manage Open Source in Pharma and R/Pharma events including AddEvent, Credly, EventBrite, GitHub, Hopin (now Ring Central), Posit, Sessionize, Slido and Zoom. Please refer to the terms and conditions of these sites.\nWe expect you to provide your full name and email address for our events. You may have to register with one or more of the platforms listed above to use their services."
+    "text": "🎉 Thank You!\n    Your message has been sent successfully.\n    Back to Home"
+  },
+  {
+    "objectID": "contact-page-old.html",
+    "href": "contact-page-old.html",
+    "title": "Contact Us",
+    "section": "",
+    "text": "Name\n      \n    \n\n    \n      Email\n      \n    \n\n    \n      Message\n      \n    \n\n    \n    \n      Leave this field blank\n      \n    \n\n    \n      Send Message\n    \n\n    \n    \n    \n    \n    \n  \n\n  \n  \n    \n      Submitting...\n    \n    Submitting your message..."
   },
   {
     "objectID": "docs/ai-day/index.html",
@@ -210,25 +245,32 @@
     "text": "APAC Schedule\nR/Pharma is exited to bring the first APAC-targeted schedule this year.\nTap or hover on talk titles for abstracts and speaker names for bios. All times are in IST on June 17, 2026.\n\n\n07:30 IST\n\nGarrett Grolemund (Posit)\n, \nPhil Bowsher (Posit)\n\n\nUse AI to build and share insights from health data\n115 min\n\n\n\n\n09:25 IST\n\nBreak\n5 min\n\n\n\n09:30 IST\n\nHarshavardhan Bajoria (UnStop)\n\n\nBeyond the Prompt: Building Truly Autonomous AI Agents with MCP\n60 min\n\n\n\n\n10:30 IST\n\nMia Chen (CIMS Global)\n\n\nHands Dirty First: Practical Notes from Before, During, and After Building Agentic Workflows\n30 min\n\n\n\n\n11:00 IST\n\nAnannya Roy Chowdhury (AWS)\n\n\nMy Agents fought and became friends under 5 mins\n30 min"
   },
   {
+    "objectID": "docs/hangout/guests/dsjoberg/index.html",
+    "href": "docs/hangout/guests/dsjoberg/index.html",
+    "title": "Daniel Sjoberg",
+    "section": "",
+    "text": "Daniel Sjoberg is a data scientist, biostatistician, and open-source developer serving as an executive director at Kardigan. Previously he was a Senior Principal Data Scientist at Genentech/Roche, as well as a Lead Data Science Manager at the Prostate Cancer Clinical Trials Consortium, and a Senior Biostatistician at Memorial Sloan Kettering Cancer Center in New York City. Daniel is an avid R package developer. His research interests include adaptive methods in clinical trials, precision medicine, predictive modeling, and prostate cancer screening methods. In his free time, Daniel enjoys baking, going to the beach, and running."
+  },
+  {
+    "objectID": "docs/hangout/guests/index.html",
+    "href": "docs/hangout/guests/index.html",
+    "title": "Guests of the R/Pharma Hangouts",
+    "section": "",
+    "text": "Brian Repko\n\n\nSoftware and Data Engineer\n\n\n\n\n\n\n\n\n\n\nDaniel Sjoberg\n\n\nData Scientist\n\n\n\n\n\n\n\n\n\n\nRich Iannone\n\n\nSenior Software Engineer\n\n\n\n\n\n\n\n\n\n\nJames Wade\n\n\nSenior Research Scientist\n\n\n\n\n\n\n\n\n\n\nBruno Rodrigues\n\n\nStatistician\n\n\n\n\n\n\n\n\n\n\nBarret Schloerke\n\n\nSoftware Engineer\n\n\n\n\n\n\n\n\n\n\nShannon Pileggi\n\n\nAssociate Director, Data Science\n\n\n\n\n\n\n\n\n\n\nKevin Ushey\n\n\nSoftware Engineer\n\n\n\n\n\n\n\n\n\n\nDevin Pastoor\n\n\nChief Technology & Product Officer\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "docs/hangout/guests/riannone/index.html",
+    "href": "docs/hangout/guests/riannone/index.html",
+    "title": "Rich Iannone",
+    "section": "",
+    "text": "Rich Iannone is a Senior Software Engineer at Posit. His background is in programming, data analysis, and data visualization. Much of his current software engineering work on Python and R packages is intended to make working with data easier. He truly believes that with the right approach, tools like these can be both powerful and easy to use."
+  },
+  {
     "objectID": "docs/hangout/guests/brodrigues/index.html",
     "href": "docs/hangout/guests/brodrigues/index.html",
     "title": "Bruno Rodrigues",
     "section": "",
     "text": "Bruno Rodrigues is the head of the statistics department at the Ministry of Research and Higher Education in Luxembourg. Before that he was senior data scientist and then manager in the data science team at PwC Luxembourg, and before that he was a research assistant at STATEC Research. His hobbies are boxing, lifting weights, cycling, cooking and reading or listening to audiobooks, which is more compatible with the life of a young father."
-  },
-  {
-    "objectID": "docs/hangout/guests/jwade/index.html",
-    "href": "docs/hangout/guests/jwade/index.html",
-    "title": "James Wade",
-    "section": "",
-    "text": "James Wade is a Senior Research Scientist in Core R&D at Dow, where he works on digital transformation efforts at the intersection of chemistry, data science, and AI. His work focuses on applying machine learning and generative AI to accelerate R&D workflows, including predictive modeling, automated reporting, and deployment of agentic tools."
-  },
-  {
-    "objectID": "docs/hangout/guests/spileggi/index.html",
-    "href": "docs/hangout/guests/spileggi/index.html",
-    "title": "Shannon Pileggi",
-    "section": "",
-    "text": "Shannon Pileggi (she/her) is an Associate Directory of Data Science at The Prostate Cancer Clinical Trials Consortium, an occasional blogger, a frequent workshop instructor, and a member of the R-Ladies Leadership team. She enjoys automating data wrangling and data outputs, and making both data insights and learning new material digestible."
   },
   {
     "objectID": "docs/hangout/guests/dpastoor/index.html",
@@ -238,46 +280,60 @@
     "text": "As CTPO of A2-Ai, Devin works with clients to deliver end-to-end solutions that support quantitative decision-making. Devin specializes in bridging the unique characteristics of each client’s IT structure with the needs of the scientific team. Some of his focuses for clients include providing strategies to migrate from existing tools to more modern cloud-based workflows, and building prototype tools and dashboards to solve business challenges. Before joining A2-Ai, Devin worked as a principal solutions engineer to help dozens of organizations ranging from the FDA to small biotech and device manufacturers to develop and implement data science solutions.\nDevin received his B.S. in Biochemistry from University of North Carolina, Chapel Hill, his Master of Toxicology from North Carolina State University, and his PhD in Pharmaceutical Sciences from University of Maryland, Baltimore. His doctoral training focused on application of quantitative methods and regulatory strategy to accelerate the development of pharmaceutical products. In addition, he served as an ORISE fellow at the FDA working to improve the agency’s capability to analyze large datasets across disease areas for regulatory policy and decision-making. He then spent time consulting across many of the top 10 pharma companies around how to adopt novel data analysis toolchains, before joining Metrum Research Group, where he grew a new Technology Solutions group from the ground up. He led the development of a validated high performance compute platform, designed novel analytics tools, handled data management and governance, and grew a technical consulting arm targeting various stages of the drug development lifecycle from genomic analysis through manufacturing quality assurance. Devin is a world-leading expert in the use of R and python in controlled and validated environments. He has trained hundreds of scientists on how to do rigorous data science, and has successfully guided dozens of organizations looking to adopt open source data science tooling."
   },
   {
-    "objectID": "docs/hangout/guests/kushey/index.html",
-    "href": "docs/hangout/guests/kushey/index.html",
-    "title": "Kevin Ushey",
-    "section": "",
-    "text": "Kevin Ushey is a software engineer at Posit, and previously worked as as a statistical programmer at the rglab within the Fred Hutchinson Cancer Research Center. Kevin is a tool builder – he enjoys developing computational tools that help researchers and scientists to achieve their analytic goals.\nKevin completed his MSc in Statistics at the University of British Columbia, under the supervision of Jenny Bryan. His thesis involved the study of gene-gene and gene-Rx interaction effects, and statistical assessment of these epistatic effects in yeast growth curves."
-  },
-  {
-    "objectID": "docs/hangout/recordings/rep_nix/index.html#resources-mentioned-in-the-hangout",
-    "href": "docs/hangout/recordings/rep_nix/index.html#resources-mentioned-in-the-hangout",
-    "title": "Reproducible Data Science with Nix",
-    "section": "Resources mentioned in the Hangout",
-    "text": "Resources mentioned in the Hangout\n\nSession slides https://b-rodrigues.github.io/repro_r_pharma/ and accompanying GitHub repository https://github.com/b-rodrigues/repro_r_pharma/tree/main\n{rix} documentation https://docs.ropensci.org/rix/index.html\n{rixpress} documentation https://b-rodrigues.github.io/rixpress/\nT language https://tstats-project.org/index.html"
-  },
-  {
-    "objectID": "docs/hangout/recordings/rep_nix/index.html#additional-examples",
-    "href": "docs/hangout/recordings/rep_nix/index.html#additional-examples",
-    "title": "Reproducible Data Science with Nix",
-    "section": "Additional Examples",
-    "text": "Additional Examples\nVisit the repositories below to see two additional showcases of Nix for reproducible data science:\n\nrinpharma/demo_rix: Using {rix} to manage R dependencies for Pharmaverse example R scripts.\nrinpharma/demo_t_workflow: Using the T language to run a clinical simulation pipeline originally created with the {targets} package."
-  },
-  {
-    "objectID": "docs/hangout/recordings/pointblank/index.html#resources-mentioned-in-the-hangout",
-    "href": "docs/hangout/recordings/pointblank/index.html#resources-mentioned-in-the-hangout",
-    "title": "Pointblank, GT, and Great Docs: A Tour Across R and Python",
-    "section": "Resources mentioned in the Hangout",
-    "text": "Resources mentioned in the Hangout\n\nPointblank: Data Validation and Organization of Metadata for Local and Remote Tables\n\nR version: https://rstudio.github.io/pointblank/\nPython version: https://posit-dev.github.io/pointblank/\n\nPointblank examples for CDISC data:\n\nClinical Data Standards: https://posit-dev.github.io/pointblank/user-guide/metadata-import/cdisc-validation.html\nSubmission Conformance: https://posit-dev.github.io/pointblank/user-guide/metadata-import/cdisc-submission-conformance.html\n\nwatcher: Watch the file system for changes https://watcher.r-lib.org/\nGT: Easily Create Presentation-Ready Display Tables https://gt.rstudio.com/\nGreat Tables (Python) https://posit-dev.github.io/great-tables/\nCreating Effective Display Tables with the gt Package: https://rich-iannone.github.io/gt-effective-display-tables\nGreat Docs: Documentation sites for Python packages https://posit-dev.github.io/great-docs/\nGreat Docs Terminal Recordings guide https://posit-dev.github.io/great-docs/user-guide/terminal-recordings.html"
-  },
-  {
     "objectID": "docs/hangout/recordings/index.html",
     "href": "docs/hangout/recordings/index.html",
     "title": "R/Pharma Hangouts",
     "section": "",
-    "text": "Analysis Results Data with gtsummary and cards\n\n\nBuilding metadata-driven clinical summaries with the ARD format and novel workflows using gtsummary\n\n\n\n\n\nAug 18, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nPointblank, GT, and Great Docs: A Tour Across R and Python\n\n\nA tour of Pointblank, GT/Great Tables, and Great Docs across the R and Python ecosystems\n\n\n\n\n\nJul 21, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nShiny components as building blocks for AI agents\n\n\nBring Shiny apps directly into AI chat conversations and much more\n\n\n\n\n\nJun 16, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nReproducible Data Science with Nix\n\n\nHow the Nix package manager ensures multiple levels of reproducibility with {rix}, {rixpress}, and the new T language\n\n\n\n\n\nMay 19, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nOpenTelemetry with Shiny\n\n\nHarnessing the power of OpenTelemetry inside Shiny applications for observability in production\n\n\n\n\n\nApr 21, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nPackage Management in R\n\n\nA hands-on look at both renv and rv to take control of your project’s package library.\n\n\n\n\n\nMar 17, 2026\n\n\n\n\n\nNo matching items"
+    "text": "Behavior-Driven Development in the Age of AI\n\n\nWriting executable specifications with Gherkin and {cucumber} for validated, AI-ready software\n\n\n\n\n\nDec 17, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nAnalysis Results Data with gtsummary and cards\n\n\nBuilding metadata-driven clinical summaries with the ARD format and novel workflows using gtsummary\n\n\n\n\n\nAug 18, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nPointblank, GT, and Great Docs: A Tour Across R and Python\n\n\nA tour of Pointblank, GT/Great Tables, and Great Docs across the R and Python ecosystems\n\n\n\n\n\nJul 21, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nShiny components as building blocks for AI agents\n\n\nBring Shiny apps directly into AI chat conversations and much more\n\n\n\n\n\nJun 16, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nReproducible Data Science with Nix\n\n\nHow the Nix package manager ensures multiple levels of reproducibility with {rix}, {rixpress}, and the new T language\n\n\n\n\n\nMay 19, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nOpenTelemetry with Shiny\n\n\nHarnessing the power of OpenTelemetry inside Shiny applications for observability in production\n\n\n\n\n\nApr 21, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nPackage Management in R\n\n\nA hands-on look at both renv and rv to take control of your project’s package library.\n\n\n\n\n\nMar 17, 2026\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "docs/RPH2026/index.html",
-    "href": "docs/RPH2026/index.html",
-    "title": "R/Pharma Virtual 2026",
+    "objectID": "docs/hangout/recordings/spec_driven_dev/index.html#resources-mentioned-in-the-hangout",
+    "href": "docs/hangout/recordings/spec_driven_dev/index.html#resources-mentioned-in-the-hangout",
+    "title": "Behavior-Driven Development in the Age of AI",
+    "section": "Resources mentioned in the Hangout",
+    "text": "Resources mentioned in the Hangout\n\nR Library Validation using ATDD (R/Pharma 2025)\n\nPresentation slides https://brianrepko.github.io/rinpharma-2025-atdd/presentation.html\nRecording https://www.youtube.com/watch?v=nD58ZPW8e6w\nGitHub Repository https://github.com/brianrepko/rinpharma-2025-atdd\n\n{cucumber} R package https://jakubsob.github.io/cucumber/\nValidation of R libraries for FDA/EMA submissions (blog post) https://brianrepko.github.io/blog/posts/2025-11-06-quarto-gherkin/\nSpecification by Example https://gojko.net/books/specification-by-example/\nSpecification by Example - 10 Years Later https://gojko.net/2020/03/17/sbe-10-years/\nSpec-driven development Wikipedia page https://en.wikipedia.org/wiki/Spec-driven_development\nAwesome Spec-Driven Development (SDD) https://github.com/engineering4ai/awesome-spec-driven-development\nPAIR (AI TFL Automated Generation) https://www.cdisc.org/sites/default/files/interchange/presentations/public/3C.5%20PAIR.pdf\nVerisian https://verisian.com/\nCDISC Analysis Concepts Model https://cdisc-org.github.io/analysis-concepts/\nPointblank, GT, and Great Docs: A Tour Across R and Python (R/Pharma Hangout) https://rinpharma.com/docs/hangout/recordings/pointblank/"
+  },
+  {
+    "objectID": "docs/hangout/recordings/package_management/index.html#resources-mentioned-in-the-hangout",
+    "href": "docs/hangout/recordings/package_management/index.html#resources-mentioned-in-the-hangout",
+    "title": "Package Management in R",
+    "section": "Resources mentioned in the Hangout",
+    "text": "Resources mentioned in the Hangout\n\nrig: The R installation manager https://github.com/r-lib/rig?tab=readme-ov-file#id-macos-installer\nPractical {renv} (Shannon Pileggi) https://www.youtube.com/watch?v=l01u7Ue9pIQ\nrenv: Project environments for R https://rstudio.github.io/renv/index.html\n\nFAQ https://rstudio.github.io/renv/articles/faq.html\nIntroduction to {renv} https://rstudio.github.io/renv/articles/renv.html\nUsing {renv} with Docker https://rstudio.github.io/renv/articles/docker.html\n\nrv: A declarative R package manager https://a2-ai.github.io/rv-docs\nPharmaverse examples https://pharmaverse.github.io/examples\nThe R-Podcast Episode 32: RStudio’s Big Move and Kevin Ushey https://r-podcast.org/032-rsconf2020-part1/"
+  },
+  {
+    "objectID": "docs/hangout/recordings/shinymcp/index.html#resources-mentioned-in-the-hangout",
+    "href": "docs/hangout/recordings/shinymcp/index.html#resources-mentioned-in-the-hangout",
+    "title": "Shiny components as building blocks for AI agents",
+    "section": "Resources mentioned in the Hangout",
+    "text": "Resources mentioned in the Hangout\n\nPresentation materials: https://github.com/JamesHWade/shinymcp/tree/main/inst/examples/rpharma-hangout\n{shinymcp}: https://jameshwade.github.io/shinymcp\nBackground blog post on {shinymcp}: https://jameshwade.com/posts/2026-02-21_shinymcp.html\n{dsprrr}: https://jameshwade.github.io/dsprrr\nGEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning https://arxiv.org/abs/2507.19457\n{deputy}: https://jameshwade.github.io/deputy"
+  },
+  {
+    "objectID": "docs/people/index.html",
+    "href": "docs/people/index.html",
+    "title": "People",
     "section": "",
-    "text": "The ninth R/Pharma conference has wrapped up. Four days of workshops (24 workshops plus a hackathon) and two days of conference presentations across Europe/US and APAC time zones. A huge thank you to all the workshop and conference presenters.\nRecordings will follow shortly."
+    "text": "R/Pharma is a volunteer organization. All the people listed below donate their time, energy and effort to put on great events for the community for free."
+  },
+  {
+    "objectID": "docs/people/index.html#europe-us-organizing-team",
+    "href": "docs/people/index.html#europe-us-organizing-team",
+    "title": "People",
+    "section": "Europe / US Organizing Team",
+    "text": "Europe / US Organizing Team\n\n\n\nNatalia Andriychuk\n\n\n\n\n\nGilead\n\n\n\n\n\n\n\n\nPaulo Bargo\n\n\n\n\n\nRevalia\n\n\n\n\n\n\n\n\nJames Black\n\n\n\n\n\nNovartis\n\n\n\n\n\n\n\n\n\nMichael Blanks\n\n\n\n\n\nExelixis\n\n\n\n\n\n\n\n\nPhil Bowsher\n\n\n\n\n\nPosit\n\n\n\n\n\n\n\n\n\nAnna Giczewska\n\n\n\n\n\nDuke\n\n\n\n\n\n\n\n\nShannon Haughton\n\n\n\n\n\nGlaxosmithkline\n\n\n\n\n\n\n\n\nKatie Igartua\n\n\n\n\n\nTempus\n\n\n\n\n\n\n\n\nNing Leng\n\n\n\n\n\nAbbvie\n\n\n\n\n\n\n\n\n\nHarvey Lieberman\n\n\n\n\n\nNovartis\n\n\n\n\n\n\n\n\n\nMelvin Munsaka\n\n\n\n\n\nAbbVie\n\n\n\n\n\n\n\n\nSatish Murthy\n\n\n\n\n\nJanssen\n\n\n\n\n\n\n\n\nEric Nantz\n\n\n\n\n\nEli Lilly\n\n\n\n\n\n\n\n\n\nSam Parmar\n\n\n\n\n\nPfizer\n\n\n\n\n\n\n\n\n\nRita Pecuch\n\n\n\n\n\nTakeda\n\n\n\n\n\n\n\n\n\nVictoria Prince\n\n\n\n\n\nTakeda\n\n\n\n\n\n\n\n\nElena Rantou\n\n\n\n\n\nFDA\n\n\n\n\n\n\n\n\nPaul Schuette\n\n\n\n\n\nFDA\n\n\n\n\n\n\n\n\nJonathan Tisack\n\n\n\n\n\nAmgen\n\n\n\n\n\n\n\n\nJared Woolfolk\n\n\n\n\n\nGenmab"
+  },
+  {
+    "objectID": "docs/people/index.html#apac-organizing-team",
+    "href": "docs/people/index.html#apac-organizing-team",
+    "title": "People",
+    "section": "APAC Organizing Team",
+    "text": "APAC Organizing Team\n\n\n\nDaniel Sabanés Bové\n\n\n\n\n\nRCONIS\n\n\n\n\n\n\n\n\n\nJonathan Carroll\n\n\n\n\n\nIrregularly Scheduled Programming\n\n\n\n\n\n\n\n\n\nYanli Chang\n\n\n\n\n\nJohnson & Johnson\n\n\n\n\n\n\n\n\nYuichi Nakajima\n\n\n\n\n\nGlaxoSmithkline K.K.\n\n\n\n\n\n\n\n\nXiaolin Song\n\n\n\n\n\nTakeda\n\n\n\n\n\n\n\n\n\nSteven Ting\n\n\n\n\n\nCytel\n\n\n\n\n\n\n\n\nFrank Yang\n\n\n\n\n\nCIMS Global\n\n\n\n\n\n\n\n\nJoe Zhu\n\n\n\n\n\nRoche"
+  },
+  {
+    "objectID": "docs/people/index.html#ex-organizing-committee-members",
+    "href": "docs/people/index.html#ex-organizing-committee-members",
+    "title": "People",
+    "section": "Ex-Organizing Committee Members",
+    "text": "Ex-Organizing Committee Members\nWe are grateful for the hard work and dedication of ex-committtee members.\n\n\nSmitha Ankinakatte (Syncorp Health Pvt Ltd)\nBella Feng (EQRx)\nEllis Hughes (GlaxoSmithKline)\nJoanna Moćko-Łazarewicz (Appsilon)\nHarshal Khanolkar (Novo Nordisk)\nReinhold Koch (Roche / Genentech)\nEdward Lauzier (Merck)\nMichael Lawrence (Roche / Genentech)\nMin Lee (Amgen)\nMaya Malepati (Procogia)\nJuliane Manitz (EMD Serono)\nDaniella Mark (Procogia)\nJenna Reps (Johnson & Johnson)\nEric Simms (Glaxosmithkline)\nJohn Sims (Pfizer)\nVolha Tryputsen (Janssen)\nJeremy Wildfire (Gilead)\nAudrey Yeo (Roche / Genentech)"
   },
   {
     "objectID": "docs/conference/index.html",
@@ -287,52 +343,10 @@
     "text": "Open Source in Pharma is a transperant non-profit. Use the fields below to get to know our organisation, and where you can get involved.\n\nIncoporated as a corporation in 2021 and recognised as a registered non-profit by North Carolina in 2022 (link), Open Source in Pharma was originally formed to govern and support the R/Pharma conference. This has expanded to the R/Pharma task forces, and supporting efforts like the creation of Coursera content.\n\n\n\n\n\n\nNoteMission statement\n\n\n\nFoster a global community centred around adoption of open source technology in Pharma by being an inclusive software foundation devoted to an open philosophy, participatory community driven development, and connecting practitioners into a cohesive community.\nOpen Source in Pharma Goals\nThe following aspirational goals support the overall mission. As a foundation we seek to:\n\nchampion the use of open-source and community participation through the development of an open education curriculum\nremain vendor neutral\ncontinue to foster the community through conferences, meetups and provide a collaborative platform for discussion\nbe a welcoming and inclusive worldwide organization at all levels\ncelebrate excellence, openness and service in an open source context within the Pharma community\n\n\n\n\nConference Organising Committee\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Name\n      \n      \n        Years\n      \n      \n        Affiliation\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\nName\n\n\n\nYears\n\n\n\nAffiliation\n\n\n\n\n\n\n\n\nHarvey Lieberman\n\n\nPresident\n\n\nAssociate Director, Novartis\n\n\n\n\n\n\nJames Black\n\n\n2012-2024\n\n\nSenior Director, Roche\n\n\n\n\n\n\nMichael Blanks\n\n\nTreasurer, VP of Finance \n\n\nAssociate Director, BeiGene\n\n\n\n\n\n\nPhil Bowsher\n\n\nVice Chair, VP of Development \n\n\nDirector, Posit\n\n\n\n\n\n\nPaulo Bargo\n\n\nChair, VP of Operations \n\n\nHead R&D Data and AA, Ethicon\n\n\n\n\n\n\nNo matching items\n\n\n\nSummit Organising Committee\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Name\n      \n      \n        Years\n      \n      \n        Affiliation\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\nName\n\n\n\nYears\n\n\n\nAffiliation\n\n\n\n\n\n\n\n\nKatie Igartua\n\n\n2024-2025\n\n\nVP, Tempus\n\n\n\n\n\n\nPhil Bowsher\n\n\n2023-2025\n\n\nDirector, Posit\n\n\n\n\n\n\nHarvey Lieberman\n\n\n2023-2025\n\n\nAssociate Director, Novartis\n\n\n\n\n\n\nJames Black\n\n\n2023-2025\n\n\nExecutive Director, Novartis\n\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About this website",
+    "objectID": "docs/support/index.html",
+    "href": "docs/support/index.html",
+    "title": "R/Pharma Support",
     "section": "",
-    "text": "Visit the Overview tab to learn more about R/Pharma."
-  },
-  {
-    "objectID": "about.html#overview",
-    "href": "about.html#overview",
-    "title": "About this website",
-    "section": "",
-    "text": "Visit the Overview tab to learn more about R/Pharma."
-  },
-  {
-    "objectID": "about.html#people",
-    "href": "about.html#people",
-    "title": "About this website",
-    "section": "People",
-    "text": "People\nVisit the people tab to learn about who is involved."
-  },
-  {
-    "objectID": "about.html#conference",
-    "href": "about.html#conference",
-    "title": "About this website",
-    "section": "Conference",
-    "text": "Conference\nVisit the conference tab to find out about the R/Pharma conferences and events."
-  },
-  {
-    "objectID": "about.html#summit",
-    "href": "about.html#summit",
-    "title": "About this website",
-    "section": "Summit",
-    "text": "Summit\nVisit the summit tab to learn about the face-to-face summits."
-  },
-  {
-    "objectID": "about.html#blog",
-    "href": "about.html#blog",
-    "title": "About this website",
-    "section": "Blog",
-    "text": "Blog\nVisit the blog tab to keep up to date with R/Pharma."
-  },
-  {
-    "objectID": "about.html#support",
-    "href": "about.html#support",
-    "title": "About this website",
-    "section": "Support",
-    "text": "Support\nVisit the support tab find out about R/Pharma supporters."
+    "text": "R/Pharma is fortunate to have the support of many amazing organizations over the years. We would like to thank the following for all their financial support:\n\n\nAbbvie\nB2S\nBeigene\nBiogen\nGilead\nHarvard\nJ&J\nMerck\nMetrum Research Group\nPfizer\nPosit\nRoche"
   }
 ]

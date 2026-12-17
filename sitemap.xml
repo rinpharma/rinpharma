@@ -1,327 +1,335 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://rinpharma.com/index.html</loc>
-    <lastmod>2026-11-02T22:28:49.894Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/thank-you.html</loc>
-    <lastmod>2026-11-02T22:28:49.894Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/license.html</loc>
-    <lastmod>2026-11-02T22:28:49.894Z</lastmod>
+    <loc>https://rinpharma.com/docs/RPH2026/index.html</loc>
+    <lastmod>2026-12-17T21:27:14.325Z</lastmod>
   </url>
   <url>
     <loc>https://rinpharma.com/docs/events/index.html</loc>
-    <lastmod>2026-11-02T22:28:49.861Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/summit/posts/2023-shiny-validation.html</loc>
-    <lastmod>2026-11-02T22:28:49.889Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/summit/posts/2025-ai.html</loc>
-    <lastmod>2026-11-02T22:28:49.889Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/summit/posts/2025-sce.html</loc>
-    <lastmod>2026-11-02T22:28:49.889Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/summit/posts/2026-ai-practice.html</loc>
-    <lastmod>2026-11-02T22:28:49.889Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/summit/posts/2024-dataformat.html</loc>
-    <lastmod>2026-11-02T22:28:49.889Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/summit/posts/2026-eu-automation.html</loc>
-    <lastmod>2026-11-02T22:28:49.890Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/summit/posts/2023-interactive-csr.html</loc>
-    <lastmod>2026-11-02T22:28:49.889Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/summit/posts/2026-eu-open-source-submissions.html</loc>
-    <lastmod>2026-11-02T22:28:49.890Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/summit/posts/2025-change-mgt.html</loc>
-    <lastmod>2026-11-02T22:28:49.889Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/summit/posts/2025-python.html</loc>
-    <lastmod>2026-11-02T22:28:49.889Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/summit/posts/2023-change-mgt.html</loc>
-    <lastmod>2026-11-02T22:28:49.889Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/summit/posts/2026-env-packages.html</loc>
-    <lastmod>2026-11-02T22:28:49.889Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/summit/posts/2023-multi-modal.html</loc>
-    <lastmod>2026-11-02T22:28:49.889Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/summit/posts/2024-rproducts.html</loc>
-    <lastmod>2026-11-02T22:28:49.889Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/summit/posts/2026-open-source-submissions.html</loc>
-    <lastmod>2026-11-02T22:28:49.890Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/summit/posts/2024-sce.html</loc>
-    <lastmod>2026-11-02T22:28:49.889Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/summit/posts/2024-change-mgt.html</loc>
-    <lastmod>2026-11-02T22:28:49.889Z</lastmod>
+    <lastmod>2026-12-17T21:27:14.333Z</lastmod>
   </url>
   <url>
     <loc>https://rinpharma.com/docs/faq/index.html</loc>
-    <lastmod>2026-11-02T22:28:49.862Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/hangout/recordings/shiny_otel/index.html</loc>
-    <lastmod>2026-11-02T22:28:49.887Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/hangout/recordings/package_management/index.html</loc>
-    <lastmod>2026-11-02T22:28:49.884Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/hangout/recordings/ards/index.html</loc>
-    <lastmod>2026-11-02T22:28:49.883Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/hangout/recordings/shinymcp/index.html</loc>
-    <lastmod>2026-11-02T22:28:49.888Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/hangout/guests/index.html</loc>
-    <lastmod>2026-11-02T22:28:49.865Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/hangout/guests/dsjoberg/index.html</loc>
-    <lastmod>2026-11-02T22:28:49.865Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/hangout/guests/bschloerke/index.html</loc>
-    <lastmod>2026-11-02T22:28:49.862Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/hangout/guests/riannone/index.html</loc>
-    <lastmod>2026-11-02T22:28:49.867Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/hangout/upcoming/index.html</loc>
-    <lastmod>2026-11-02T22:28:49.888Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/people/index.html</loc>
-    <lastmod>2026-11-02T22:28:49.889Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/blog/posts/2026-11-01-brian-bole-2026/index.html</loc>
-    <lastmod>2026-11-02T22:28:49.860Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/blog/posts/2026-02-09-hangouts/index.html</loc>
-    <lastmod>2026-11-02T22:28:49.857Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/blog/posts/2025-11-04-brianbole/index.html</loc>
-    <lastmod>2026-11-02T22:28:49.852Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/blog/posts/2026-06-26-genAI-recordings/index.html</loc>
-    <lastmod>2026-11-02T22:28:49.860Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/blog/posts/2026-06-07-genAI-APAC-schedule/index.html</loc>
-    <lastmod>2026-11-02T22:28:49.859Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/blog/posts/2025-07-25-hackathon/index.html</loc>
-    <lastmod>2026-11-02T22:28:49.850Z</lastmod>
+    <lastmod>2026-12-17T21:27:14.333Z</lastmod>
   </url>
   <url>
     <loc>https://rinpharma.com/docs/blog/posts/2025-07-30-genAI/index.html</loc>
-    <lastmod>2026-11-02T22:28:49.851Z</lastmod>
+    <lastmod>2026-12-17T21:27:14.326Z</lastmod>
   </url>
   <url>
-    <loc>https://rinpharma.com/docs/support/index.html</loc>
-    <lastmod>2026-11-02T22:28:49.891Z</lastmod>
+    <loc>https://rinpharma.com/docs/blog/posts/2026-06-26-genAI-recordings/index.html</loc>
+    <lastmod>2026-12-17T21:27:14.332Z</lastmod>
   </url>
   <url>
-    <loc>https://rinpharma.com/contact-page-old.html</loc>
-    <lastmod>2026-11-02T22:28:49.849Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/privacy.html</loc>
-    <lastmod>2026-11-02T22:28:49.894Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/terms.html</loc>
-    <lastmod>2026-11-02T22:28:49.894Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/blog/posts/2025-06-14-announcements/index.html</loc>
-    <lastmod>2026-11-02T22:28:49.850Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/blog/posts/2026-05-12-genAI-schedule/index.html</loc>
-    <lastmod>2026-11-02T22:28:49.859Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/blog/posts/2026-04-26-genAI-announcement/index.html</loc>
-    <lastmod>2026-11-02T22:28:49.859Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/blog/posts/2025-10-28-apac/index.html</loc>
-    <lastmod>2026-11-02T22:28:49.852Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/blog/posts/2025-10-18-expo/index.html</loc>
-    <lastmod>2026-11-02T22:28:49.851Z</lastmod>
+    <loc>https://rinpharma.com/docs/blog/posts/2025-11-04-brianbole/index.html</loc>
+    <lastmod>2026-12-17T21:27:14.327Z</lastmod>
   </url>
   <url>
     <loc>https://rinpharma.com/docs/blog/posts/2026-09-11-workshops/index.html</loc>
-    <lastmod>2026-11-02T22:28:49.860Z</lastmod>
+    <lastmod>2026-12-17T21:27:14.332Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/blog/posts/2025-10-18-expo/index.html</loc>
+    <lastmod>2026-12-17T21:27:14.326Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/blog/posts/2026-06-07-genAI-APAC-schedule/index.html</loc>
+    <lastmod>2026-12-17T21:27:14.332Z</lastmod>
   </url>
   <url>
     <loc>https://rinpharma.com/docs/blog/posts/2026-04-03-call-for-talks/index.html</loc>
-    <lastmod>2026-11-02T22:28:49.857Z</lastmod>
+    <lastmod>2026-12-17T21:27:14.330Z</lastmod>
   </url>
   <url>
-    <loc>https://rinpharma.com/docs/blog/index.html</loc>
-    <lastmod>2026-11-02T22:28:49.850Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/ai-day/index.html</loc>
-    <lastmod>2026-11-02T22:28:49.850Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/hangout/guests/brodrigues/index.html</loc>
-    <lastmod>2026-11-02T22:28:49.862Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/hangout/guests/jwade/index.html</loc>
-    <lastmod>2026-11-02T22:28:49.866Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/hangout/guests/spileggi/index.html</loc>
-    <lastmod>2026-11-02T22:28:49.881Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/hangout/guests/dpastoor/index.html</loc>
-    <lastmod>2026-11-02T22:28:49.862Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/hangout/guests/kushey/index.html</loc>
-    <lastmod>2026-11-02T22:28:49.866Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/hangout/recordings/rep_nix/index.html</loc>
-    <lastmod>2026-11-02T22:28:49.886Z</lastmod>
+    <loc>https://rinpharma.com/docs/hangout/recordings/shiny_otel/index.html</loc>
+    <lastmod>2026-12-17T21:27:14.353Z</lastmod>
   </url>
   <url>
     <loc>https://rinpharma.com/docs/hangout/recordings/pointblank/index.html</loc>
-    <lastmod>2026-11-02T22:28:49.885Z</lastmod>
+    <lastmod>2026-12-17T21:27:14.351Z</lastmod>
   </url>
   <url>
-    <loc>https://rinpharma.com/docs/hangout/recordings/index.html</loc>
-    <lastmod>2026-11-02T22:28:49.883Z</lastmod>
+    <loc>https://rinpharma.com/docs/hangout/recordings/ards/index.html</loc>
+    <lastmod>2026-12-17T21:27:14.349Z</lastmod>
   </url>
   <url>
-    <loc>https://rinpharma.com/docs/RPH2026/index.html</loc>
-    <lastmod>2026-11-02T22:28:49.850Z</lastmod>
+    <loc>https://rinpharma.com/docs/hangout/recordings/rep_nix/index.html</loc>
+    <lastmod>2026-12-17T21:27:14.352Z</lastmod>
   </url>
   <url>
-    <loc>https://rinpharma.com/docs/conference/index.html</loc>
-    <lastmod>2026-11-02T22:28:49.861Z</lastmod>
+    <loc>https://rinpharma.com/docs/hangout/upcoming/index.html</loc>
+    <lastmod>2026-12-17T21:27:14.354Z</lastmod>
   </url>
   <url>
-    <loc>https://rinpharma.com/docs/summit/posts/2023-sce.html</loc>
-    <lastmod>2026-11-02T22:28:49.889Z</lastmod>
+    <loc>https://rinpharma.com/docs/hangout/guests/kushey/index.html</loc>
+    <lastmod>2026-12-17T21:27:14.337Z</lastmod>
   </url>
   <url>
-    <loc>https://rinpharma.com/docs/summit/posts/2025-quality.html</loc>
-    <lastmod>2026-11-02T22:28:49.889Z</lastmod>
+    <loc>https://rinpharma.com/docs/hangout/guests/bschloerke/index.html</loc>
+    <lastmod>2026-12-17T21:27:14.334Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/hangout/guests/spileggi/index.html</loc>
+    <lastmod>2026-12-17T21:27:14.348Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/hangout/guests/brepko/index.html</loc>
+    <lastmod>2026-12-17T21:27:14.334Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/hangout/guests/jwade/index.html</loc>
+    <lastmod>2026-12-17T21:27:14.337Z</lastmod>
   </url>
   <url>
     <loc>https://rinpharma.com/docs/summit/posts/2026-driving-adoption.html</loc>
-    <lastmod>2026-11-02T22:28:49.889Z</lastmod>
+    <lastmod>2026-12-17T21:27:14.355Z</lastmod>
   </url>
   <url>
-    <loc>https://rinpharma.com/docs/summit/posts/2025-CROs.html</loc>
-    <lastmod>2026-11-02T22:28:49.889Z</lastmod>
+    <loc>https://rinpharma.com/docs/summit/posts/2023-change-mgt.html</loc>
+    <lastmod>2026-12-17T21:27:14.354Z</lastmod>
   </url>
   <url>
-    <loc>https://rinpharma.com/docs/summit/posts/2026-eu-agentic-safeguards.html</loc>
-    <lastmod>2026-11-02T22:28:49.889Z</lastmod>
+    <loc>https://rinpharma.com/docs/summit/posts/2026-open-source-submissions.html</loc>
+    <lastmod>2026-12-17T21:27:14.355Z</lastmod>
   </url>
   <url>
-    <loc>https://rinpharma.com/docs/summit/posts/2026-eu-renv-sce.html</loc>
-    <lastmod>2026-11-02T22:28:49.890Z</lastmod>
+    <loc>https://rinpharma.com/docs/summit/posts/2025-sce.html</loc>
+    <lastmod>2026-12-17T21:27:14.355Z</lastmod>
   </url>
   <url>
-    <loc>https://rinpharma.com/docs/summit/posts/2024-small-mid-pharma.html</loc>
-    <lastmod>2026-11-02T22:28:49.889Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/summit/posts/2023-ai.html</loc>
-    <lastmod>2026-11-02T22:28:49.889Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/summit/posts/2024-r-pkg-validation.html</loc>
-    <lastmod>2026-11-02T22:28:49.889Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/summit/posts/2026-ai-trust-governance.html</loc>
-    <lastmod>2026-11-02T22:28:49.889Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/summit/posts/2026-eu-app-validation.html</loc>
-    <lastmod>2026-11-02T22:28:49.890Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/summit/posts/2023-case-os.html</loc>
-    <lastmod>2026-11-02T22:28:49.889Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/summit/posts/2024-shiny-validation.html</loc>
-    <lastmod>2026-11-02T22:28:49.889Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rinpharma.com/docs/summit/posts/2023-os-depends.html</loc>
-    <lastmod>2026-11-02T22:28:49.889Z</lastmod>
+    <loc>https://rinpharma.com/docs/summit/posts/2026-env-packages.html</loc>
+    <lastmod>2026-12-17T21:27:14.355Z</lastmod>
   </url>
   <url>
     <loc>https://rinpharma.com/docs/summit/posts/2026-future-ard.html</loc>
-    <lastmod>2026-11-02T22:28:49.890Z</lastmod>
+    <lastmod>2026-12-17T21:27:14.355Z</lastmod>
   </url>
   <url>
-    <loc>https://rinpharma.com/docs/summit/posts/2024-ai.html</loc>
-    <lastmod>2026-11-02T22:28:49.889Z</lastmod>
+    <loc>https://rinpharma.com/docs/summit/posts/2024-dataformat.html</loc>
+    <lastmod>2026-12-17T21:27:14.354Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/summit/posts/2024-rproducts.html</loc>
+    <lastmod>2026-12-17T21:27:14.354Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/summit/posts/2024-change-mgt.html</loc>
+    <lastmod>2026-12-17T21:27:14.354Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/summit/posts/2023-ai.html</loc>
+    <lastmod>2026-12-17T21:27:14.354Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/summit/posts/2025-python.html</loc>
+    <lastmod>2026-12-17T21:27:14.355Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/summit/posts/2023-sce.html</loc>
+    <lastmod>2026-12-17T21:27:14.354Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/summit/posts/2026-ai-practice.html</loc>
+    <lastmod>2026-12-17T21:27:14.355Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/summit/posts/2024-r-pkg-validation.html</loc>
+    <lastmod>2026-12-17T21:27:14.354Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/summit/posts/2023-interactive-csr.html</loc>
+    <lastmod>2026-12-17T21:27:14.354Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/summit/posts/2023-multi-modal.html</loc>
+    <lastmod>2026-12-17T21:27:14.354Z</lastmod>
   </url>
   <url>
     <loc>https://rinpharma.com/docs/summit/index.html</loc>
-    <lastmod>2026-11-02T22:28:49.889Z</lastmod>
+    <lastmod>2026-12-17T21:27:14.354Z</lastmod>
   </url>
   <url>
     <loc>https://rinpharma.com/about.html</loc>
-    <lastmod>2026-11-02T22:28:49.849Z</lastmod>
+    <lastmod>2026-12-17T21:27:14.324Z</lastmod>
   </url>
   <url>
     <loc>https://rinpharma.com/contact.html</loc>
-    <lastmod>2026-11-02T22:28:49.849Z</lastmod>
+    <lastmod>2026-12-17T21:27:14.324Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/terms.html</loc>
+    <lastmod>2026-12-17T21:27:14.358Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/license.html</loc>
+    <lastmod>2026-12-17T21:27:14.358Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/privacy.html</loc>
+    <lastmod>2026-12-17T21:27:14.358Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/index.html</loc>
+    <lastmod>2026-12-17T21:27:14.358Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/thank-you.html</loc>
+    <lastmod>2026-12-17T21:27:14.358Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/contact-page-old.html</loc>
+    <lastmod>2026-12-17T21:27:14.324Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/ai-day/index.html</loc>
+    <lastmod>2026-12-17T21:27:14.325Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/summit/posts/2026-eu-automation.html</loc>
+    <lastmod>2026-12-17T21:27:14.355Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/summit/posts/2026-eu-app-validation.html</loc>
+    <lastmod>2026-12-17T21:27:14.355Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/summit/posts/2026-eu-agentic-safeguards.html</loc>
+    <lastmod>2026-12-17T21:27:14.355Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/summit/posts/2024-sce.html</loc>
+    <lastmod>2026-12-17T21:27:14.354Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/summit/posts/2023-shiny-validation.html</loc>
+    <lastmod>2026-12-17T21:27:14.354Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/summit/posts/2024-shiny-validation.html</loc>
+    <lastmod>2026-12-17T21:27:14.354Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/summit/posts/2024-small-mid-pharma.html</loc>
+    <lastmod>2026-12-17T21:27:14.355Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/summit/posts/2023-os-depends.html</loc>
+    <lastmod>2026-12-17T21:27:14.354Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/summit/posts/2023-case-os.html</loc>
+    <lastmod>2026-12-17T21:27:14.354Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/summit/posts/2025-quality.html</loc>
+    <lastmod>2026-12-17T21:27:14.355Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/summit/posts/2026-ai-trust-governance.html</loc>
+    <lastmod>2026-12-17T21:27:14.355Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/summit/posts/2025-change-mgt.html</loc>
+    <lastmod>2026-12-17T21:27:14.355Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/summit/posts/2026-eu-renv-sce.html</loc>
+    <lastmod>2026-12-17T21:27:14.355Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/summit/posts/2025-ai.html</loc>
+    <lastmod>2026-12-17T21:27:14.355Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/summit/posts/2024-ai.html</loc>
+    <lastmod>2026-12-17T21:27:14.354Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/summit/posts/2025-CROs.html</loc>
+    <lastmod>2026-12-17T21:27:14.355Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/summit/posts/2026-eu-open-source-submissions.html</loc>
+    <lastmod>2026-12-17T21:27:14.355Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/hangout/guests/dsjoberg/index.html</loc>
+    <lastmod>2026-12-17T21:27:14.336Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/hangout/guests/index.html</loc>
+    <lastmod>2026-12-17T21:27:14.336Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/hangout/guests/riannone/index.html</loc>
+    <lastmod>2026-12-17T21:27:14.338Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/hangout/guests/brodrigues/index.html</loc>
+    <lastmod>2026-12-17T21:27:14.334Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/hangout/guests/dpastoor/index.html</loc>
+    <lastmod>2026-12-17T21:27:14.334Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/hangout/recordings/index.html</loc>
+    <lastmod>2026-12-17T21:27:14.349Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/hangout/recordings/spec_driven_dev/index.html</loc>
+    <lastmod>2026-12-17T21:27:14.354Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/hangout/recordings/package_management/index.html</loc>
+    <lastmod>2026-12-17T21:27:14.350Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/hangout/recordings/shinymcp/index.html</loc>
+    <lastmod>2026-12-17T21:27:14.353Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/blog/index.html</loc>
+    <lastmod>2026-12-17T21:27:14.325Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/blog/posts/2025-07-25-hackathon/index.html</loc>
+    <lastmod>2026-12-17T21:27:14.325Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/blog/posts/2025-10-28-apac/index.html</loc>
+    <lastmod>2026-12-17T21:27:14.326Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/blog/posts/2026-05-12-genAI-schedule/index.html</loc>
+    <lastmod>2026-12-17T21:27:14.332Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/blog/posts/2026-11-01-brian-bole-2026/index.html</loc>
+    <lastmod>2026-12-17T21:27:14.333Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/blog/posts/2026-02-09-hangouts/index.html</loc>
+    <lastmod>2026-12-17T21:27:14.330Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/blog/posts/2026-04-26-genAI-announcement/index.html</loc>
+    <lastmod>2026-12-17T21:27:14.332Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/blog/posts/2025-06-14-announcements/index.html</loc>
+    <lastmod>2026-12-17T21:27:14.325Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/people/index.html</loc>
+    <lastmod>2026-12-17T21:27:14.354Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/conference/index.html</loc>
+    <lastmod>2026-12-17T21:27:14.333Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rinpharma.com/docs/support/index.html</loc>
+    <lastmod>2026-12-17T21:27:14.356Z</lastmod>
   </url>
 </urlset>

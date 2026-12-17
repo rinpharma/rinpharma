@@ -16,7 +16,45 @@
 <link>https://rinpharma.com/docs/hangout/recordings/</link>
 </image>
 <generator>quarto-1.11.9</generator>
-<lastBuildDate>Tue, 18 Aug 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>Behavior-Driven Development in the Age of AI</title>
+  <link>https://rinpharma.com/docs/hangout/recordings/spec_driven_dev/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/pOBBC6V_P6M" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
+<section id="resources-mentioned-in-the-hangout" class="level2">
+<h2 class="anchored" data-anchor-id="resources-mentioned-in-the-hangout">Resources mentioned in the Hangout</h2>
+<ul>
+<li>R Library Validation using ATDD (R/Pharma 2025)
+<ul>
+<li>Presentation slides <a href="https://brianrepko.github.io/rinpharma-2025-atdd/presentation.html" class="uri">https://brianrepko.github.io/rinpharma-2025-atdd/presentation.html</a></li>
+<li>Recording <a href="https://www.youtube.com/watch?v=nD58ZPW8e6w" class="uri">https://www.youtube.com/watch?v=nD58ZPW8e6w</a></li>
+<li>GitHub Repository <a href="https://github.com/brianrepko/rinpharma-2025-atdd" class="uri">https://github.com/brianrepko/rinpharma-2025-atdd</a></li>
+</ul></li>
+<li><code>{cucumber}</code> R package <a href="https://jakubsob.github.io/cucumber/" class="uri">https://jakubsob.github.io/cucumber/</a></li>
+<li>Validation of R libraries for FDA/EMA submissions (blog post) <a href="https://brianrepko.github.io/blog/posts/2025-11-06-quarto-gherkin/" class="uri">https://brianrepko.github.io/blog/posts/2025-11-06-quarto-gherkin/</a></li>
+<li>Specification by Example <a href="https://gojko.net/books/specification-by-example/" class="uri">https://gojko.net/books/specification-by-example/</a></li>
+<li>Specification by Example - 10 Years Later <a href="https://gojko.net/2020/03/17/sbe-10-years/" class="uri">https://gojko.net/2020/03/17/sbe-10-years/</a></li>
+<li>Spec-driven development Wikipedia page <a href="https://en.wikipedia.org/wiki/Spec-driven_development" class="uri">https://en.wikipedia.org/wiki/Spec-driven_development</a></li>
+<li>Awesome Spec-Driven Development (SDD) <a href="https://github.com/engineering4ai/awesome-spec-driven-development" class="uri">https://github.com/engineering4ai/awesome-spec-driven-development</a></li>
+<li>PAIR (AI TFL Automated Generation) <a href="https://www.cdisc.org/sites/default/files/interchange/presentations/public/3C.5%20PAIR.pdf" class="uri">https://www.cdisc.org/sites/default/files/interchange/presentations/public/3C.5%20PAIR.pdf</a></li>
+<li>Verisian <a href="https://verisian.com/" class="uri">https://verisian.com/</a></li>
+<li>CDISC Analysis Concepts Model <a href="https://cdisc-org.github.io/analysis-concepts/" class="uri">https://cdisc-org.github.io/analysis-concepts/</a></li>
+<li>Pointblank, GT, and Great Docs: A Tour Across R and Python (R/Pharma Hangout) <a href="https://rinpharma.com/docs/hangout/recordings/pointblank/" class="uri">https://rinpharma.com/docs/hangout/recordings/pointblank/</a></li>
+</ul>
+
+
+</section>
+
+ ]]></description>
+  <guid>https://rinpharma.com/docs/hangout/recordings/spec_driven_dev/</guid>
+  <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://rinpharma.com/docs/hangout/recordings/spec_driven_dev/featured.png" medium="image" type="image/png" height="81" width="144"/>
+</item>
 <item>
   <title>Analysis Results Data with gtsummary and cards</title>
   <link>https://rinpharma.com/docs/hangout/recordings/ards/</link>
