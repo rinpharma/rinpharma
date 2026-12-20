@@ -19,62 +19,6 @@
 <generator>quarto-1.11.9</generator>
 <lastBuildDate>Mon, 05 Oct 2026 00:00:00 GMT</lastBuildDate>
 <item>
-  <title>Open Source in Filings - R Validation in 2026 (2026 EU Summit)</title>
-  <link>https://rinpharma.com/docs/summit/posts/2026-eu-open-source-submissions.html</link>
-  <description><![CDATA[ 
-
-
-
-
-
-<section id="are-concerns-about-open-source-in-filings-solved" class="level1">
-<h1>Are Concerns About Open Source in Filings Solved?</h1>
-<p>Discussion summary from the inaugural R/Pharma EU Summit at Novartis in Basel on October 5, 2026, alongside BioTechX.</p>
-<p>See also: <a href="../../../docs/summit/posts/2026-open-source-submissions.html">2026 US Discussion</a></p>
-<section id="short-answer-not-fully" class="level2">
-<h2 class="anchored" data-anchor-id="short-answer-not-fully">Short Answer: Not Fully</h2>
-<p>The main unresolved problem is how regulatory reviewers can reliably reproduce submitted results. This is especially difficult when a reviewer does not use R or lacks technical support, the required environment, or package setup. Even when a reviewer uses R, reproducibility is not guaranteed.</p>
-</section>
-<section id="main-concerns" class="level2">
-<h2 class="anchored" data-anchor-id="main-concerns">Main Concerns</h2>
-<ol type="1">
-<li><strong>Reproducibility:</strong> reviewers unfamiliar with R face significant barriers to rerunning analyses.</li>
-<li><strong>Validation and verification:</strong> people use these terms differently, particularly in submissions mixing programming languages. Sponsors need to state acceptable discrepancies and explain expected differences explicitly.</li>
-<li><strong>Reviewer readiness:</strong> education and technical readiness vary between agencies. Code alone is insufficient; reviewers may need setup support, instructions for running analyses, and context for interpreting them.</li>
-<li><strong>Dependencies and version changes:</strong> a large package stack behind a clinical study report (CSR) increases installation demands. Reproducing results years later may be difficult as packages and systems change. SAS was perceived as more backward-compatible, potentially making this a concern for open source.</li>
-<li><strong>Human support:</strong> there is no clear support model when reproduction fails. Help may require agency IT, specialist technical teams, and a shared support structure outside the agency.</li>
-</ol>
-</section>
-<section id="possible-solutions-discussed" class="level2">
-<h2 class="anchored" data-anchor-id="possible-solutions-discussed">Possible Solutions Discussed</h2>
-<p>These were proposals, not established solutions or regulatory commitments:</p>
-<ul>
-<li><strong>Set expectations early:</strong> tell reviewers up front that a submission uses open-source tools.</li>
-<li><strong>Improve submission documentation:</strong> use a clear Analysis Data Reviewer’s Guide (ADRG) template. An R Consortium submissions working group pilot was described as working on this. Video walkthroughs could demonstrate setup and explain what to review in the ADRG and submission.</li>
-<li><strong>Make statisticians the first contact:</strong> they are well placed to explain both technical differences and expected analytical discrepancies when reviewers cannot reproduce R results.</li>
-<li><strong>Define acceptable discrepancies in advance.</strong></li>
-<li><strong>Provide standardised package environments:</strong> industry could jointly create a curated, regulator-friendly, installable environment rather than only a shared repository. Collaboration with regulator IT was suggested; the specific examples, possibly FDA and China’s CDE, were uncertain in the summary.</li>
-<li><strong>Explore infrastructure options:</strong> WebAssembly and webR were mentioned.</li>
-<li><strong>Fund technical support inside agencies:</strong> industry could collectively fund IT staff to set up environments and answer questions. Participants perceived a support gap, while noting conflicts of interest would make support from an individual pharma company problematic.</li>
-<li><strong>Use AI skills:</strong> these might help set up environments or explain discrepancies when regulators re-check R results in another language.</li>
-</ul>
-</section>
-<section id="takeaway" class="level2">
-<h2 class="anchored" data-anchor-id="takeaway">Takeaway</h2>
-<p>The problem extends beyond validating packages. Reviewers need reproducible environments, clear expectations and documentation, and a workable human support model.</p>
-
-
-</section>
-</section>
-
- ]]></description>
-  <category>2026</category>
-  <category>EU Summit</category>
-  <category>Validation</category>
-  <guid>https://rinpharma.com/docs/summit/posts/2026-eu-open-source-submissions.html</guid>
-  <pubDate>Mon, 05 Oct 2026 00:00:00 GMT</pubDate>
-</item>
-<item>
   <title>Rule-Based vs AI-Driven Automation (2026 EU Summit)</title>
   <link>https://rinpharma.com/docs/summit/posts/2026-eu-automation.html</link>
   <description><![CDATA[ 
@@ -332,67 +276,49 @@
   <pubDate>Mon, 05 Oct 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
-  <title>Open Source Submissions (2026)</title>
-  <link>https://rinpharma.com/docs/summit/posts/2026-open-source-submissions.html</link>
+  <title>Open Source in Filings - R Validation in 2026 (2026 EU Summit)</title>
+  <link>https://rinpharma.com/docs/summit/posts/2026-eu-open-source-submissions.html</link>
   <description><![CDATA[ 
 
 
 
 
 
-<section id="open-source-submissions" class="level1">
-<h1>Open Source Submissions</h1>
-<section id="sas-vs.-r-in-practice" class="level2">
-<h2 class="anchored" data-anchor-id="sas-vs.-r-in-practice">SAS vs.&nbsp;R in Practice</h2>
+<section id="are-concerns-about-open-source-in-filings-solved" class="level1">
+<h1>Are Concerns About Open Source in Filings Solved?</h1>
+<p>Discussion summary from the inaugural R/Pharma EU Summit at Novartis in Basel on October 5, 2026, alongside BioTechX.</p>
+<p>See also: <a href="../../../docs/summit/posts/2026-open-source-submissions.html">2026 US Discussion</a></p>
+<section id="short-answer-not-fully" class="level2">
+<h2 class="anchored" data-anchor-id="short-answer-not-fully">Short Answer: Not Fully</h2>
+<p>The main unresolved problem is how regulatory reviewers can reliably reproduce submitted results. This is especially difficult when a reviewer does not use R or lacks technical support, the required environment, or package setup. Even when a reviewer uses R, reproducibility is not guaranteed.</p>
+</section>
+<section id="main-concerns" class="level2">
+<h2 class="anchored" data-anchor-id="main-concerns">Main Concerns</h2>
+<ol type="1">
+<li><strong>Reproducibility:</strong> reviewers unfamiliar with R face significant barriers to rerunning analyses.</li>
+<li><strong>Validation and verification:</strong> people use these terms differently, particularly in submissions mixing programming languages. Sponsors need to state acceptable discrepancies and explain expected differences explicitly.</li>
+<li><strong>Reviewer readiness:</strong> education and technical readiness vary between agencies. Code alone is insufficient; reviewers may need setup support, instructions for running analyses, and context for interpreting them.</li>
+<li><strong>Dependencies and version changes:</strong> a large package stack behind a clinical study report (CSR) increases installation demands. Reproducing results years later may be difficult as packages and systems change. SAS was perceived as more backward-compatible, potentially making this a concern for open source.</li>
+<li><strong>Human support:</strong> there is no clear support model when reproduction fails. Help may require agency IT, specialist technical teams, and a shared support structure outside the agency.</li>
+</ol>
+</section>
+<section id="possible-solutions-discussed" class="level2">
+<h2 class="anchored" data-anchor-id="possible-solutions-discussed">Possible Solutions Discussed</h2>
+<p>These were proposals, not established solutions or regulatory commitments:</p>
 <ul>
-<li><strong>Stickiness of Existing Tools</strong>: People already using R want to keep using R; people already using SAS often stay in SAS - the challenge is not about closing a technical gap</li>
-<li><strong>Closing the Gap Isn’t Enough</strong>: Even if the SAS/R capability gap disappeared, the adoption problem wouldn’t - users stay with what they know</li>
-<li><strong>Focus on Making It Easier</strong>: The productive question is how to reduce friction for those who <em>do</em> want to move, not how to force parity</li>
+<li><strong>Set expectations early:</strong> tell reviewers up front that a submission uses open-source tools.</li>
+<li><strong>Improve submission documentation:</strong> use a clear Analysis Data Reviewer’s Guide (ADRG) template. An R Consortium submissions working group pilot was described as working on this. Video walkthroughs could demonstrate setup and explain what to review in the ADRG and submission.</li>
+<li><strong>Make statisticians the first contact:</strong> they are well placed to explain both technical differences and expected analytical discrepancies when reviewers cannot reproduce R results.</li>
+<li><strong>Define acceptable discrepancies in advance.</strong></li>
+<li><strong>Provide standardised package environments:</strong> industry could jointly create a curated, regulator-friendly, installable environment rather than only a shared repository. Collaboration with regulator IT was suggested; the specific examples, possibly FDA and China’s CDE, were uncertain in the summary.</li>
+<li><strong>Explore infrastructure options:</strong> WebAssembly and webR were mentioned.</li>
+<li><strong>Fund technical support inside agencies:</strong> industry could collectively fund IT staff to set up environments and answer questions. Participants perceived a support gap, while noting conflicts of interest would make support from an individual pharma company problematic.</li>
+<li><strong>Use AI skills:</strong> these might help set up environments or explain discrepancies when regulators re-check R results in another language.</li>
 </ul>
 </section>
-<section id="risk-of-not-adopting-open-source" class="level2">
-<h2 class="anchored" data-anchor-id="risk-of-not-adopting-open-source">Risk of Not Adopting Open Source</h2>
-<ul>
-<li><strong>Should Be Acknowledged</strong>: There is real risk in <em>not</em> adopting R/open source (talent, tooling, innovation pace), and this should be part of the conversation</li>
-<li><strong>But Adoption Still Isn’t Easy</strong>: Acknowledging the risk doesn’t magically make the transition simple</li>
-</ul>
-</section>
-<section id="communicating-with-reviewers" class="level2">
-<h2 class="anchored" data-anchor-id="communicating-with-reviewers">Communicating with Reviewers</h2>
-<ul>
-<li><strong>Successful Submission Playbook</strong>: Let your reviewers know what you’re doing - the community has been sharing talking points and blog posts on how to run a successful submission</li>
-<li><strong>“Make Them Follow the Instructions”</strong>: If someone in your organization isn’t familiar with R, have them run through the submission instructions themselves - that shakes out issues before the FDA sees them</li>
-<li><strong>Denali Example</strong>: Companies (e.g., Denali) that have submitted successfully communicated <em>ahead</em> to FDA about what they were doing and how - making the submission itself seamless</li>
-<li><strong>Community Effort Beyond Code</strong>: The community could contribute more by sharing what worked in reviewer communications - which instructions were sent, what feedback came back, what patterns generalize</li>
-</ul>
-</section>
-<section id="fda-is-agnostic-to-software" class="level2">
-<h2 class="anchored" data-anchor-id="fda-is-agnostic-to-software">FDA is Agnostic to Software</h2>
-<ul>
-<li><strong>Consensus</strong>: We’re “almost there” on adaptability - many of the remaining barriers are our own habits, not FDA requirements</li>
-<li><strong>FDA Has Been Clear</strong>: They are agnostic to the software used, as long as the submission is well-communicated and reproducible</li>
-</ul>
-</section>
-<section id="environments-and-reproducibility" class="level2">
-<h2 class="anchored" data-anchor-id="environments-and-reproducibility">Environments and Reproducibility</h2>
-<ul>
-<li><strong>renv Frustrations</strong>: Several participants shared ongoing struggles with renv - echoing the environments session, the guidance was to talk to Posit with concrete failure information</li>
-<li><strong>A Manifest-Style Idea</strong>: Could something like the Shiny Server manifest (a declarative statement of packages and versions the server needs) evolve into an “IQ 2.0” style artifact for submissions? Floated as an idea worth exploring</li>
-</ul>
-</section>
-<section id="ai-in-submission-workflows" class="level2">
-<h2 class="anchored" data-anchor-id="ai-in-submission-workflows">AI in Submission Workflows</h2>
-<ul>
-<li><strong>AI for Finalization and Development</strong>: General agreement that AI is useful for finalizing artifacts and as a coding assistant during development</li>
-<li><strong>No Full Agentic AI</strong>: Participants were <em>not</em> comfortable with fully agentic AI where no human is involved</li>
-<li><strong>You Own the Code</strong>: You own the code and are responsible for the output - it doesn’t matter whether AI helped write it</li>
-<li><strong>QC Still Required</strong>: R code must still be QC’d whether it was AI-augmented or not</li>
-<li><strong>Guardrails</strong>: Guardrails were flagged as an important companion topic, echoing themes from the AI Trust and Governance session</li>
-</ul>
-</section>
-<section id="overall-takeaway" class="level2">
-<h2 class="anchored" data-anchor-id="overall-takeaway">Overall Takeaway</h2>
-<p>Regulators are ready for open-source submissions - what’s left is largely our own habits, our communication with reviewers, and reliable tooling for reproducible environments. AI can accelerate development and finalization, but code ownership and QC responsibilities do not change.</p>
+<section id="takeaway" class="level2">
+<h2 class="anchored" data-anchor-id="takeaway">Takeaway</h2>
+<p>The problem extends beyond validating packages. Reviewers need reproducible environments, clear expectations and documentation, and a workable human support model.</p>
 
 
 </section>
@@ -400,10 +326,10 @@
 
  ]]></description>
   <category>2026</category>
-  <category>OS</category>
-  <category>Regulatory</category>
-  <guid>https://rinpharma.com/docs/summit/posts/2026-open-source-submissions.html</guid>
-  <pubDate>Sun, 13 Sep 2026 00:00:00 GMT</pubDate>
+  <category>EU Summit</category>
+  <category>Validation</category>
+  <guid>https://rinpharma.com/docs/summit/posts/2026-eu-open-source-submissions.html</guid>
+  <pubDate>Mon, 05 Oct 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>AI in Practice (2026)</title>
@@ -474,62 +400,6 @@
   <category>2026</category>
   <category>AI</category>
   <guid>https://rinpharma.com/docs/summit/posts/2026-ai-practice.html</guid>
-  <pubDate>Sun, 13 Sep 2026 00:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>Future of ARD/ARS (2026)</title>
-  <link>https://rinpharma.com/docs/summit/posts/2026-future-ard.html</link>
-  <description><![CDATA[ 
-
-
-
-
-
-<section id="future-of-ardars" class="level1">
-<h1>Future of ARD/ARS</h1>
-<section id="value-proposition-for-sponsors" class="level2">
-<h2 class="anchored" data-anchor-id="value-proposition-for-sponsors">Value Proposition for Sponsors</h2>
-<ul>
-<li><strong>Strong But Hard to Implement</strong>: The value proposition for sponsors adopting ARS (including Analysis Result Datasets) is much stronger than for regulators - but implementation remains a real challenge</li>
-<li><strong>Efficiency of TFL Generation</strong>: Standard analysis result datasets let sponsors generate TFLs efficiently from a shared intermediate form</li>
-<li><strong>Powerful Downstream Uses</strong>: When ARDs are curated well (especially cross-study, cross-indication), snapping a dashboard or a query chat on top can be very powerful</li>
-<li><strong>Metadata Curation is the Bottleneck</strong>: Doing this well requires deep metadata-curation expertise that many staff programmers do not have</li>
-</ul>
-</section>
-<section id="value-proposition-for-regulators-is-nebulous" class="level2">
-<h2 class="anchored" data-anchor-id="value-proposition-for-regulators-is-nebulous">Value Proposition for Regulators is Nebulous</h2>
-<ul>
-<li><strong>FDA Isn’t Asking</strong>: Companies that have given ARDs to the FDA report that reviewers <em>can</em> generate different TFLs from them, but there’s no clear signal that FDA needs or wants this</li>
-<li><strong>“Nice, But For Them”</strong>: Reviewers often just want a static copy - the extra flexibility isn’t being requested</li>
-<li><strong>Uncertain ROI on the Regulator Side</strong>: Without demand, sponsors have less incentive to solve the hard implementation problems purely for regulator benefit</li>
-</ul>
-</section>
-<section id="complexity-of-the-standard" class="level2">
-<h2 class="anchored" data-anchor-id="complexity-of-the-standard">Complexity of the Standard</h2>
-<ul>
-<li><strong>Convoluted UML</strong>: The ARS specification, as originally proposed, is a very complex UML diagram - even people familiar with ontologies find it hard to parse</li>
-<li><strong>Barrier to Effective Use</strong>: Understanding and effectively using ARS as currently specified is a real barrier to adoption</li>
-</ul>
-</section>
-<section id="the-case-for-a-light-ars" class="level2">
-<h2 class="anchored" data-anchor-id="the-case-for-a-light-ars">The Case for a “Light” ARS</h2>
-<ul>
-<li><strong>Agent-Friendly Metadata</strong>: With the rise of AI agents, using an ARD with a smaller, lighter metadata layer as agent context can go a long way</li>
-<li><strong>Open Question</strong>: Is a lighter version of ARDs - one that agents can use effectively - enough for most purposes? That was the core discussion point</li>
-</ul>
-</section>
-<section id="overall-takeaway" class="level2">
-<h2 class="anchored" data-anchor-id="overall-takeaway">Overall Takeaway</h2>
-<p>Three main messages: the sponsor value proposition for ARS is strong but implementation is hard; the regulator value proposition is unclear because regulators aren’t asking for it; and the future of ARS may well be a “light” version that trades full specification complexity for something agents (and humans) can actually use.</p>
-
-
-</section>
-</section>
-
- ]]></description>
-  <category>2026</category>
-  <category>ARD</category>
-  <guid>https://rinpharma.com/docs/summit/posts/2026-future-ard.html</guid>
   <pubDate>Sun, 13 Sep 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
@@ -661,6 +531,194 @@
   <pubDate>Sun, 13 Sep 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
+  <title>Future of ARD/ARS (2026)</title>
+  <link>https://rinpharma.com/docs/summit/posts/2026-future-ard.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<section id="future-of-ardars" class="level1">
+<h1>Future of ARD/ARS</h1>
+<section id="value-proposition-for-sponsors" class="level2">
+<h2 class="anchored" data-anchor-id="value-proposition-for-sponsors">Value Proposition for Sponsors</h2>
+<ul>
+<li><strong>Strong But Hard to Implement</strong>: The value proposition for sponsors adopting ARS (including Analysis Result Datasets) is much stronger than for regulators - but implementation remains a real challenge</li>
+<li><strong>Efficiency of TFL Generation</strong>: Standard analysis result datasets let sponsors generate TFLs efficiently from a shared intermediate form</li>
+<li><strong>Powerful Downstream Uses</strong>: When ARDs are curated well (especially cross-study, cross-indication), snapping a dashboard or a query chat on top can be very powerful</li>
+<li><strong>Metadata Curation is the Bottleneck</strong>: Doing this well requires deep metadata-curation expertise that many staff programmers do not have</li>
+</ul>
+</section>
+<section id="value-proposition-for-regulators-is-nebulous" class="level2">
+<h2 class="anchored" data-anchor-id="value-proposition-for-regulators-is-nebulous">Value Proposition for Regulators is Nebulous</h2>
+<ul>
+<li><strong>FDA Isn’t Asking</strong>: Companies that have given ARDs to the FDA report that reviewers <em>can</em> generate different TFLs from them, but there’s no clear signal that FDA needs or wants this</li>
+<li><strong>“Nice, But For Them”</strong>: Reviewers often just want a static copy - the extra flexibility isn’t being requested</li>
+<li><strong>Uncertain ROI on the Regulator Side</strong>: Without demand, sponsors have less incentive to solve the hard implementation problems purely for regulator benefit</li>
+</ul>
+</section>
+<section id="complexity-of-the-standard" class="level2">
+<h2 class="anchored" data-anchor-id="complexity-of-the-standard">Complexity of the Standard</h2>
+<ul>
+<li><strong>Convoluted UML</strong>: The ARS specification, as originally proposed, is a very complex UML diagram - even people familiar with ontologies find it hard to parse</li>
+<li><strong>Barrier to Effective Use</strong>: Understanding and effectively using ARS as currently specified is a real barrier to adoption</li>
+</ul>
+</section>
+<section id="the-case-for-a-light-ars" class="level2">
+<h2 class="anchored" data-anchor-id="the-case-for-a-light-ars">The Case for a “Light” ARS</h2>
+<ul>
+<li><strong>Agent-Friendly Metadata</strong>: With the rise of AI agents, using an ARD with a smaller, lighter metadata layer as agent context can go a long way</li>
+<li><strong>Open Question</strong>: Is a lighter version of ARDs - one that agents can use effectively - enough for most purposes? That was the core discussion point</li>
+</ul>
+</section>
+<section id="overall-takeaway" class="level2">
+<h2 class="anchored" data-anchor-id="overall-takeaway">Overall Takeaway</h2>
+<p>Three main messages: the sponsor value proposition for ARS is strong but implementation is hard; the regulator value proposition is unclear because regulators aren’t asking for it; and the future of ARS may well be a “light” version that trades full specification complexity for something agents (and humans) can actually use.</p>
+
+
+</section>
+</section>
+
+ ]]></description>
+  <category>2026</category>
+  <category>ARD</category>
+  <guid>https://rinpharma.com/docs/summit/posts/2026-future-ard.html</guid>
+  <pubDate>Sun, 13 Sep 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Reproducible Environments (2026)</title>
+  <link>https://rinpharma.com/docs/summit/posts/2026-env-packages.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<section id="reproducible-environments" class="level1">
+<h1>Reproducible Environments</h1>
+<p>See also: <a href="../../../docs/summit/posts/2023-sce.html">2023 Discussion</a>, <a href="../../../docs/summit/posts/2024-sce.html">2024 Discussion</a>, <a href="../../../docs/summit/posts/2025-sce.html">2025 Discussion</a></p>
+<section id="the-submission-reproducibility-challenge" class="level2">
+<h2 class="anchored" data-anchor-id="the-submission-reproducibility-challenge">The Submission Reproducibility Challenge</h2>
+<ul>
+<li><strong>The “Recipe” We Ship</strong>: For submissions, sponsors must record the environment - R version, package versions, proprietary packages - so regulators can attempt to reproduce results</li>
+<li><strong>OS Mismatch</strong>: Sponsors typically develop on Linux (often containerized), while regulators run Windows - the recipe must be detailed enough to bridge that gap and get regulators as close as possible to the original environment</li>
+<li><strong>How Far Do We Go?</strong>: How much testing is required before shipping is dominating discussions</li>
+</ul>
+</section>
+<section id="locked-down-vs.-open-environments" class="level2">
+<h2 class="anchored" data-anchor-id="locked-down-vs.-open-environments">Locked-Down vs.&nbsp;Open Environments</h2>
+<ul>
+<li><strong>Both Are Needed</strong>: Organizations need a spectrum of options for different use cases, not a single environment strategy</li>
+<li><strong>Locked-Down Advantages</strong>: Reproducibility is baked in - grab the container, revisit later, and it just works</li>
+<li><strong>Open Environment Challenges</strong>: Reproducibility problems happen when users hit package/environment management issues for the first time and only learn about them <em>after</em> something breaks</li>
+<li><strong>Managing Both</strong>: Strategies exist for managing open environments, but there are still real bumps</li>
+</ul>
+</section>
+<section id="tooling-renv-rv-uv" class="level2">
+<h2 class="anchored" data-anchor-id="tooling-renv-rv-uv">Tooling: renv, rv, uv</h2>
+<ul>
+<li><strong>Learning Curve</strong>: renv, rv, uv and similar tools require users to understand <em>why</em> they exist and what they’re doing behind the scenes - a tall order for the average user</li>
+<li><strong>Feedback to Vendors</strong>: A direct request to the community from Posit - when renv (or similar) doesn’t work, file it. Capture what you were trying to do, include log files, and send a GitHub issue (or reach out via your rep if it must be private). Without that context, the problems are hard to fix</li>
+</ul>
+</section>
+<section id="base-starting-point" class="level2">
+<h2 class="anchored" data-anchor-id="base-starting-point">Base Starting Point</h2>
+<ul>
+<li><strong>Every Project a Snowflake?</strong>: If every project starts from base R and layers on renv/rv from scratch, you’re rebuilding from square one each time</li>
+<li><strong>A Common Core</strong>: Better model - agree on a shared core set of packages/elements consistent across projects, then layer only the project-specific extras on top</li>
+<li><strong>Reduces Variability</strong>: A common baseline keeps the surface area small and makes environments more predictable across teams</li>
+</ul>
+</section>
+<section id="overall-takeaway" class="level2">
+<h2 class="anchored" data-anchor-id="overall-takeaway">Overall Takeaway</h2>
+<p>Reproducible environments for submissions require sponsors to think in terms of “recipes” that survive an OS change on the regulator’s end. Organizations need both locked-down and open environments, education on the tooling powering them, and a common core to avoid every project being bespoke.</p>
+
+
+</section>
+</section>
+
+ ]]></description>
+  <category>2026</category>
+  <category>SCE</category>
+  <guid>https://rinpharma.com/docs/summit/posts/2026-env-packages.html</guid>
+  <pubDate>Sun, 13 Sep 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Open Source Submissions (2026)</title>
+  <link>https://rinpharma.com/docs/summit/posts/2026-open-source-submissions.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<section id="open-source-submissions" class="level1">
+<h1>Open Source Submissions</h1>
+<section id="sas-vs.-r-in-practice" class="level2">
+<h2 class="anchored" data-anchor-id="sas-vs.-r-in-practice">SAS vs.&nbsp;R in Practice</h2>
+<ul>
+<li><strong>Stickiness of Existing Tools</strong>: People already using R want to keep using R; people already using SAS often stay in SAS - the challenge is not about closing a technical gap</li>
+<li><strong>Closing the Gap Isn’t Enough</strong>: Even if the SAS/R capability gap disappeared, the adoption problem wouldn’t - users stay with what they know</li>
+<li><strong>Focus on Making It Easier</strong>: The productive question is how to reduce friction for those who <em>do</em> want to move, not how to force parity</li>
+</ul>
+</section>
+<section id="risk-of-not-adopting-open-source" class="level2">
+<h2 class="anchored" data-anchor-id="risk-of-not-adopting-open-source">Risk of Not Adopting Open Source</h2>
+<ul>
+<li><strong>Should Be Acknowledged</strong>: There is real risk in <em>not</em> adopting R/open source (talent, tooling, innovation pace), and this should be part of the conversation</li>
+<li><strong>But Adoption Still Isn’t Easy</strong>: Acknowledging the risk doesn’t magically make the transition simple</li>
+</ul>
+</section>
+<section id="communicating-with-reviewers" class="level2">
+<h2 class="anchored" data-anchor-id="communicating-with-reviewers">Communicating with Reviewers</h2>
+<ul>
+<li><strong>Successful Submission Playbook</strong>: Let your reviewers know what you’re doing - the community has been sharing talking points and blog posts on how to run a successful submission</li>
+<li><strong>“Make Them Follow the Instructions”</strong>: If someone in your organization isn’t familiar with R, have them run through the submission instructions themselves - that shakes out issues before the FDA sees them</li>
+<li><strong>Denali Example</strong>: Companies (e.g., Denali) that have submitted successfully communicated <em>ahead</em> to FDA about what they were doing and how - making the submission itself seamless</li>
+<li><strong>Community Effort Beyond Code</strong>: The community could contribute more by sharing what worked in reviewer communications - which instructions were sent, what feedback came back, what patterns generalize</li>
+</ul>
+</section>
+<section id="fda-is-agnostic-to-software" class="level2">
+<h2 class="anchored" data-anchor-id="fda-is-agnostic-to-software">FDA is Agnostic to Software</h2>
+<ul>
+<li><strong>Consensus</strong>: We’re “almost there” on adaptability - many of the remaining barriers are our own habits, not FDA requirements</li>
+<li><strong>FDA Has Been Clear</strong>: They are agnostic to the software used, as long as the submission is well-communicated and reproducible</li>
+</ul>
+</section>
+<section id="environments-and-reproducibility" class="level2">
+<h2 class="anchored" data-anchor-id="environments-and-reproducibility">Environments and Reproducibility</h2>
+<ul>
+<li><strong>renv Frustrations</strong>: Several participants shared ongoing struggles with renv - echoing the environments session, the guidance was to talk to Posit with concrete failure information</li>
+<li><strong>A Manifest-Style Idea</strong>: Could something like the Shiny Server manifest (a declarative statement of packages and versions the server needs) evolve into an “IQ 2.0” style artifact for submissions? Floated as an idea worth exploring</li>
+</ul>
+</section>
+<section id="ai-in-submission-workflows" class="level2">
+<h2 class="anchored" data-anchor-id="ai-in-submission-workflows">AI in Submission Workflows</h2>
+<ul>
+<li><strong>AI for Finalization and Development</strong>: General agreement that AI is useful for finalizing artifacts and as a coding assistant during development</li>
+<li><strong>No Full Agentic AI</strong>: Participants were <em>not</em> comfortable with fully agentic AI where no human is involved</li>
+<li><strong>You Own the Code</strong>: You own the code and are responsible for the output - it doesn’t matter whether AI helped write it</li>
+<li><strong>QC Still Required</strong>: R code must still be QC’d whether it was AI-augmented or not</li>
+<li><strong>Guardrails</strong>: Guardrails were flagged as an important companion topic, echoing themes from the AI Trust and Governance session</li>
+</ul>
+</section>
+<section id="overall-takeaway" class="level2">
+<h2 class="anchored" data-anchor-id="overall-takeaway">Overall Takeaway</h2>
+<p>Regulators are ready for open-source submissions - what’s left is largely our own habits, our communication with reviewers, and reliable tooling for reproducible environments. AI can accelerate development and finalization, but code ownership and QC responsibilities do not change.</p>
+
+
+</section>
+</section>
+
+ ]]></description>
+  <category>2026</category>
+  <category>OS</category>
+  <category>Regulatory</category>
+  <guid>https://rinpharma.com/docs/summit/posts/2026-open-source-submissions.html</guid>
+  <pubDate>Sun, 13 Sep 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
   <title>Driving Adoption (2026)</title>
   <link>https://rinpharma.com/docs/summit/posts/2026-driving-adoption.html</link>
   <description><![CDATA[ 
@@ -728,125 +786,82 @@
   <pubDate>Sun, 13 Sep 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
-  <title>Reproducible Environments (2026)</title>
-  <link>https://rinpharma.com/docs/summit/posts/2026-env-packages.html</link>
+  <title>Python for Clinical Study Reports and Submission (2025)</title>
+  <dc:creator>Yilong Zhang</dc:creator>
+  <dc:creator>Jonathan Tisack</dc:creator>
+  <link>https://rinpharma.com/docs/summit/posts/2025-python.html</link>
   <description><![CDATA[ 
 
 
 
 
 
-<section id="reproducible-environments" class="level1">
-<h1>Reproducible Environments</h1>
-<p>See also: <a href="../../../docs/summit/posts/2023-sce.html">2023 Discussion</a>, <a href="../../../docs/summit/posts/2024-sce.html">2024 Discussion</a>, <a href="../../../docs/summit/posts/2025-sce.html">2025 Discussion</a></p>
-<section id="the-submission-reproducibility-challenge" class="level2">
-<h2 class="anchored" data-anchor-id="the-submission-reproducibility-challenge">The Submission Reproducibility Challenge</h2>
+<section id="python-for-clinical-study-reports-and-submission" class="level1">
+<h1>Python for Clinical Study Reports and Submission</h1>
+<p>Chairs: Yilong Zhang and Jonathan Tisack</p>
+<section id="industry-heterogeneity" class="level2">
+<h2 class="anchored" data-anchor-id="industry-heterogeneity">Industry Heterogeneity</h2>
 <ul>
-<li><strong>The “Recipe” We Ship</strong>: For submissions, sponsors must record the environment - R version, package versions, proprietary packages - so regulators can attempt to reproduce results</li>
-<li><strong>OS Mismatch</strong>: Sponsors typically develop on Linux (often containerized), while regulators run Windows - the recipe must be detailed enough to bridge that gap and get regulators as close as possible to the original environment</li>
-<li><strong>How Far Do We Go?</strong>: How much testing is required before shipping is dominating discussions</li>
-</ul>
-</section>
-<section id="locked-down-vs.-open-environments" class="level2">
-<h2 class="anchored" data-anchor-id="locked-down-vs.-open-environments">Locked-Down vs.&nbsp;Open Environments</h2>
+<li><strong>Medical Devices vs.&nbsp;Pharma</strong>: Different use cases and adoption patterns
 <ul>
-<li><strong>Both Are Needed</strong>: Organizations need a spectrum of options for different use cases, not a single environment strategy</li>
-<li><strong>Locked-Down Advantages</strong>: Reproducibility is baked in - grab the container, revisit later, and it just works</li>
-<li><strong>Open Environment Challenges</strong>: Reproducibility problems happen when users hit package/environment management issues for the first time and only learn about them <em>after</em> something breaks</li>
-<li><strong>Managing Both</strong>: Strategies exist for managing open environments, but there are still real bumps</li>
-</ul>
-</section>
-<section id="tooling-renv-rv-uv" class="level2">
-<h2 class="anchored" data-anchor-id="tooling-renv-rv-uv">Tooling: renv, rv, uv</h2>
-<ul>
-<li><strong>Learning Curve</strong>: renv, rv, uv and similar tools require users to understand <em>why</em> they exist and what they’re doing behind the scenes - a tall order for the average user</li>
-<li><strong>Feedback to Vendors</strong>: A direct request to the community from Posit - when renv (or similar) doesn’t work, file it. Capture what you were trying to do, include log files, and send a GitHub issue (or reach out via your rep if it must be private). Without that context, the problems are hard to fix</li>
-</ul>
-</section>
-<section id="base-starting-point" class="level2">
-<h2 class="anchored" data-anchor-id="base-starting-point">Base Starting Point</h2>
-<ul>
-<li><strong>Every Project a Snowflake?</strong>: If every project starts from base R and layers on renv/rv from scratch, you’re rebuilding from square one each time</li>
-<li><strong>A Common Core</strong>: Better model - agree on a shared core set of packages/elements consistent across projects, then layer only the project-specific extras on top</li>
-<li><strong>Reduces Variability</strong>: A common baseline keeps the surface area small and makes environments more predictable across teams</li>
-</ul>
-</section>
-<section id="overall-takeaway" class="level2">
-<h2 class="anchored" data-anchor-id="overall-takeaway">Overall Takeaway</h2>
-<p>Reproducible environments for submissions require sponsors to think in terms of “recipes” that survive an OS change on the regulator’s end. Organizations need both locked-down and open environments, education on the tooling powering them, and a common core to avoid every project being bespoke.</p>
-
-
-</section>
-</section>
-
- ]]></description>
-  <category>2026</category>
-  <category>SCE</category>
-  <guid>https://rinpharma.com/docs/summit/posts/2026-env-packages.html</guid>
-  <pubDate>Sun, 13 Sep 2026 00:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>AI in Pharma (2025)</title>
-  <dc:creator>Jeremy Wildfire</dc:creator>
-  <dc:creator>Sri Pavan Vemuri</dc:creator>
-  <dc:creator>Satish Murthy</dc:creator>
-  <link>https://rinpharma.com/docs/summit/posts/2025-ai.html</link>
-  <description><![CDATA[ 
-
-
-
-
-
-<section id="ai-in-pharma" class="level1">
-<h1>AI in Pharma</h1>
-<p>Chairs: Jeremy Wildfire, Sri Pavan Vemuri and Satish Murthy</p>
-<p>See also: <a href="../../../docs/summit/posts/2023-ai.html">2023 Discussion</a>, <a href="../../../docs/summit/posts/2024-ai.html">2024 Discussion</a></p>
-<section id="current-use-cases" class="level2">
-<h2 class="anchored" data-anchor-id="current-use-cases">Current Use Cases</h2>
-<ul>
-<li><strong>Development Support</strong>: Chatbots, ADM, Adam TLF coding standards, general coding support and automation</li>
-<li><strong>Specification Generation</strong>: Potential for generating specifications from SAPs and study documents to complete the code generation loop</li>
-<li><strong>Clinical Operations</strong>:
-<ul>
-<li>Improving operational efficiency</li>
-<li>Signal detection for safety monitoring</li>
+<li>Medical device engineers more familiar with Python as standard language</li>
+<li>Creates challenges managing multiple languages within organizations</li>
+<li>Some companies choosing Python-only approach despite challenges</li>
 </ul></li>
 </ul>
 </section>
-<section id="implementation-strategy" class="level2">
-<h2 class="anchored" data-anchor-id="implementation-strategy">Implementation Strategy</h2>
+<section id="primary-use-cases" class="level2">
+<h2 class="anchored" data-anchor-id="primary-use-cases">Primary Use Cases</h2>
 <ul>
-<li>Break problems into manageable pipelines</li>
-<li>Start with proof-of-concepts (POCs)</li>
-<li>Leverage domain knowledge as a key asset</li>
+<li><strong>Medical Devices</strong>:
+<ul>
+<li>Large datasets from device data</li>
+<li>Product development beyond just data analysis</li>
+<li>Engineering-driven adoption</li>
+</ul></li>
+<li><strong>Pharma Applications</strong>:
+<ul>
+<li>ETL processes for speed advantages</li>
+<li>Machine learning implementations</li>
+<li>Data engineering tasks</li>
+</ul></li>
 </ul>
 </section>
-<section id="technical-challenges" class="level2">
-<h2 class="anchored" data-anchor-id="technical-challenges">Technical Challenges</h2>
+<section id="validation-challenges" class="level2">
+<h2 class="anchored" data-anchor-id="validation-challenges">Validation Challenges</h2>
 <ul>
-<li><strong>Data Privacy</strong>: Major concern with handling sensitive clinical data securely</li>
-<li><strong>Quality Control</strong>: Issues with traceability, repeatability, and quality control</li>
-<li><strong>AI Limitations</strong>: Hallucination problems with AI outputs</li>
-<li><strong>Implementation Issues</strong>: Tendency to over-engineer solutions rather than creating manageable ones</li>
+<li><strong>R Validation Hub Principles</strong>: White paper was meant to be language-agnostic, principles apply to Python</li>
+<li><strong>Trusted Sources</strong>: Questions about what constitutes trusted sources in Python ecosystem
+<ul>
+<li>Anaconda, PyPI with RSPM scrutiny mentioned as possibilities</li>
+<li>Python ecosystem seen as “wild west” compared to R</li>
+</ul></li>
+<li><strong>Statistical Packages</strong>: Python statistical libraries still developing; roughly 8 years behind R in maturity</li>
+<li><strong>Containers</strong>: Discussion of containerization for validation approaches</li>
 </ul>
 </section>
-<section id="organizational-barriers" class="level2">
-<h2 class="anchored" data-anchor-id="organizational-barriers">Organizational Barriers</h2>
+<section id="regulatory-and-submission-status" class="level2">
+<h2 class="anchored" data-anchor-id="regulatory-and-submission-status">Regulatory and Submission Status</h2>
 <ul>
-<li><strong>Management Resistance</strong>: Leadership not being on board due to established habits</li>
-<li><strong>ROI Challenges</strong>: Difficulty demonstrating return on investment</li>
-<li><strong>Validation Requirements</strong>: Need for repeatability and validation processes</li>
-<li><strong>Training Needs</strong>: Comprehensive user training required for process changes</li>
-<li><strong>Job Security Concerns</strong>: Worries about AI-related job displacement</li>
+<li><strong>Submission Gap</strong>: No Python submissions to regulators yet (unlike R which has established precedent)</li>
+<li><strong>Regulatory Acceptance</strong>: Need for groundwork similar to what was done for R submissions</li>
+<li><strong>Pilot Programs</strong>: Reference to submission pilots (pilot 15) for future development</li>
 </ul>
 </section>
-<section id="regulatory-and-compliance-issues" class="level2">
-<h2 class="anchored" data-anchor-id="regulatory-and-compliance-issues">Regulatory and Compliance Issues</h2>
+<section id="python-vs.-r-considerations" class="level2">
+<h2 class="anchored" data-anchor-id="python-vs.-r-considerations">Python vs.&nbsp;R Considerations</h2>
 <ul>
-<li><strong>Audit Trail</strong>: Maintaining proper audit trails</li>
-<li><strong>Documentation</strong>: Ensuring complete documentation and transparency of AI pathways</li>
-<li><strong>Quality Standards</strong>: Meeting industry quality standards</li>
-<li><strong>Data Governance</strong>: Implementing proper guardrails and controls on sensitive data</li>
+<li><strong>GenAI Integration</strong>: Python more prevalent in generative AI development, potentially driving adoption</li>
+<li><strong>Large Dataset Handling</strong>: Python advantages for genetic datasets and other large-scale data due to memory limitations in R</li>
+<li><strong>Statistical Maturity</strong>: R still ahead in statistical package validation and regulatory acceptance</li>
+</ul>
+</section>
+<section id="future-directions" class="level2">
+<h2 class="anchored" data-anchor-id="future-directions">Future Directions</h2>
+<ul>
+<li>Need for Python-specific validation frameworks</li>
+<li>Development of regulatory submission pathways</li>
+<li>Balancing language choice with organizational capabilities</li>
 </ul>
 
 
@@ -855,8 +870,8 @@
 
  ]]></description>
   <category>2025</category>
-  <category>AI</category>
-  <guid>https://rinpharma.com/docs/summit/posts/2025-ai.html</guid>
+  <category>Python</category>
+  <guid>https://rinpharma.com/docs/summit/posts/2025-python.html</guid>
   <pubDate>Mon, 15 Sep 2025 00:00:00 GMT</pubDate>
 </item>
 <item>
@@ -952,95 +967,6 @@
   <category>2025</category>
   <category>Validation</category>
   <guid>https://rinpharma.com/docs/summit/posts/2025-quality.html</guid>
-  <pubDate>Mon, 15 Sep 2025 00:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>Python for Clinical Study Reports and Submission (2025)</title>
-  <dc:creator>Yilong Zhang</dc:creator>
-  <dc:creator>Jonathan Tisack</dc:creator>
-  <link>https://rinpharma.com/docs/summit/posts/2025-python.html</link>
-  <description><![CDATA[ 
-
-
-
-
-
-<section id="python-for-clinical-study-reports-and-submission" class="level1">
-<h1>Python for Clinical Study Reports and Submission</h1>
-<p>Chairs: Yilong Zhang and Jonathan Tisack</p>
-<section id="industry-heterogeneity" class="level2">
-<h2 class="anchored" data-anchor-id="industry-heterogeneity">Industry Heterogeneity</h2>
-<ul>
-<li><strong>Medical Devices vs.&nbsp;Pharma</strong>: Different use cases and adoption patterns
-<ul>
-<li>Medical device engineers more familiar with Python as standard language</li>
-<li>Creates challenges managing multiple languages within organizations</li>
-<li>Some companies choosing Python-only approach despite challenges</li>
-</ul></li>
-</ul>
-</section>
-<section id="primary-use-cases" class="level2">
-<h2 class="anchored" data-anchor-id="primary-use-cases">Primary Use Cases</h2>
-<ul>
-<li><strong>Medical Devices</strong>:
-<ul>
-<li>Large datasets from device data</li>
-<li>Product development beyond just data analysis</li>
-<li>Engineering-driven adoption</li>
-</ul></li>
-<li><strong>Pharma Applications</strong>:
-<ul>
-<li>ETL processes for speed advantages</li>
-<li>Machine learning implementations</li>
-<li>Data engineering tasks</li>
-</ul></li>
-</ul>
-</section>
-<section id="validation-challenges" class="level2">
-<h2 class="anchored" data-anchor-id="validation-challenges">Validation Challenges</h2>
-<ul>
-<li><strong>R Validation Hub Principles</strong>: White paper was meant to be language-agnostic, principles apply to Python</li>
-<li><strong>Trusted Sources</strong>: Questions about what constitutes trusted sources in Python ecosystem
-<ul>
-<li>Anaconda, PyPI with RSPM scrutiny mentioned as possibilities</li>
-<li>Python ecosystem seen as “wild west” compared to R</li>
-</ul></li>
-<li><strong>Statistical Packages</strong>: Python statistical libraries still developing; roughly 8 years behind R in maturity</li>
-<li><strong>Containers</strong>: Discussion of containerization for validation approaches</li>
-</ul>
-</section>
-<section id="regulatory-and-submission-status" class="level2">
-<h2 class="anchored" data-anchor-id="regulatory-and-submission-status">Regulatory and Submission Status</h2>
-<ul>
-<li><strong>Submission Gap</strong>: No Python submissions to regulators yet (unlike R which has established precedent)</li>
-<li><strong>Regulatory Acceptance</strong>: Need for groundwork similar to what was done for R submissions</li>
-<li><strong>Pilot Programs</strong>: Reference to submission pilots (pilot 15) for future development</li>
-</ul>
-</section>
-<section id="python-vs.-r-considerations" class="level2">
-<h2 class="anchored" data-anchor-id="python-vs.-r-considerations">Python vs.&nbsp;R Considerations</h2>
-<ul>
-<li><strong>GenAI Integration</strong>: Python more prevalent in generative AI development, potentially driving adoption</li>
-<li><strong>Large Dataset Handling</strong>: Python advantages for genetic datasets and other large-scale data due to memory limitations in R</li>
-<li><strong>Statistical Maturity</strong>: R still ahead in statistical package validation and regulatory acceptance</li>
-</ul>
-</section>
-<section id="future-directions" class="level2">
-<h2 class="anchored" data-anchor-id="future-directions">Future Directions</h2>
-<ul>
-<li>Need for Python-specific validation frameworks</li>
-<li>Development of regulatory submission pathways</li>
-<li>Balancing language choice with organizational capabilities</li>
-</ul>
-
-
-</section>
-</section>
-
- ]]></description>
-  <category>2025</category>
-  <category>Python</category>
-  <guid>https://rinpharma.com/docs/summit/posts/2025-python.html</guid>
   <pubDate>Mon, 15 Sep 2025 00:00:00 GMT</pubDate>
 </item>
 <item>
@@ -1211,6 +1137,80 @@
   <pubDate>Mon, 15 Sep 2025 00:00:00 GMT</pubDate>
 </item>
 <item>
+  <title>AI in Pharma (2025)</title>
+  <dc:creator>Jeremy Wildfire</dc:creator>
+  <dc:creator>Sri Pavan Vemuri</dc:creator>
+  <dc:creator>Satish Murthy</dc:creator>
+  <link>https://rinpharma.com/docs/summit/posts/2025-ai.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<section id="ai-in-pharma" class="level1">
+<h1>AI in Pharma</h1>
+<p>Chairs: Jeremy Wildfire, Sri Pavan Vemuri and Satish Murthy</p>
+<p>See also: <a href="../../../docs/summit/posts/2023-ai.html">2023 Discussion</a>, <a href="../../../docs/summit/posts/2024-ai.html">2024 Discussion</a></p>
+<section id="current-use-cases" class="level2">
+<h2 class="anchored" data-anchor-id="current-use-cases">Current Use Cases</h2>
+<ul>
+<li><strong>Development Support</strong>: Chatbots, ADM, Adam TLF coding standards, general coding support and automation</li>
+<li><strong>Specification Generation</strong>: Potential for generating specifications from SAPs and study documents to complete the code generation loop</li>
+<li><strong>Clinical Operations</strong>:
+<ul>
+<li>Improving operational efficiency</li>
+<li>Signal detection for safety monitoring</li>
+</ul></li>
+</ul>
+</section>
+<section id="implementation-strategy" class="level2">
+<h2 class="anchored" data-anchor-id="implementation-strategy">Implementation Strategy</h2>
+<ul>
+<li>Break problems into manageable pipelines</li>
+<li>Start with proof-of-concepts (POCs)</li>
+<li>Leverage domain knowledge as a key asset</li>
+</ul>
+</section>
+<section id="technical-challenges" class="level2">
+<h2 class="anchored" data-anchor-id="technical-challenges">Technical Challenges</h2>
+<ul>
+<li><strong>Data Privacy</strong>: Major concern with handling sensitive clinical data securely</li>
+<li><strong>Quality Control</strong>: Issues with traceability, repeatability, and quality control</li>
+<li><strong>AI Limitations</strong>: Hallucination problems with AI outputs</li>
+<li><strong>Implementation Issues</strong>: Tendency to over-engineer solutions rather than creating manageable ones</li>
+</ul>
+</section>
+<section id="organizational-barriers" class="level2">
+<h2 class="anchored" data-anchor-id="organizational-barriers">Organizational Barriers</h2>
+<ul>
+<li><strong>Management Resistance</strong>: Leadership not being on board due to established habits</li>
+<li><strong>ROI Challenges</strong>: Difficulty demonstrating return on investment</li>
+<li><strong>Validation Requirements</strong>: Need for repeatability and validation processes</li>
+<li><strong>Training Needs</strong>: Comprehensive user training required for process changes</li>
+<li><strong>Job Security Concerns</strong>: Worries about AI-related job displacement</li>
+</ul>
+</section>
+<section id="regulatory-and-compliance-issues" class="level2">
+<h2 class="anchored" data-anchor-id="regulatory-and-compliance-issues">Regulatory and Compliance Issues</h2>
+<ul>
+<li><strong>Audit Trail</strong>: Maintaining proper audit trails</li>
+<li><strong>Documentation</strong>: Ensuring complete documentation and transparency of AI pathways</li>
+<li><strong>Quality Standards</strong>: Meeting industry quality standards</li>
+<li><strong>Data Governance</strong>: Implementing proper guardrails and controls on sensitive data</li>
+</ul>
+
+
+</section>
+</section>
+
+ ]]></description>
+  <category>2025</category>
+  <category>AI</category>
+  <guid>https://rinpharma.com/docs/summit/posts/2025-ai.html</guid>
+  <pubDate>Mon, 15 Sep 2025 00:00:00 GMT</pubDate>
+</item>
+<item>
   <title>Implementation and Perspectives of CROs (2025)</title>
   <dc:creator>Douglas Henry</dc:creator>
   <dc:creator>Steven Tan</dc:creator>
@@ -1334,53 +1334,103 @@
   <pubDate>Sun, 11 Aug 2024 00:00:00 GMT</pubDate>
 </item>
 <item>
-  <title>Change management (2024)</title>
-  <dc:creator>Cassie Murcray</dc:creator>
-  <dc:creator>Dror Berel</dc:creator>
-  <link>https://rinpharma.com/docs/summit/posts/2024-change-mgt.html</link>
+  <title>Modern SCEs (2024)</title>
+  <dc:creator>James Black</dc:creator>
+  <link>https://rinpharma.com/docs/summit/posts/2024-sce.html</link>
   <description><![CDATA[ 
 
 
 
 
 
-<section id="change-management" class="level1">
-<h1>Change management</h1>
-<p>Chairs: Cassie Murcray and Dror Berel</p>
-<p>See also: <a href="../../../docs/summit/posts/2023-change-mgt.html">2023 Discussion</a></p>
-<section id="summary-transitioning-from-sas-to-r-in-the-pharmaceutical-industry" class="level2">
-<h2 class="anchored" data-anchor-id="summary-transitioning-from-sas-to-r-in-the-pharmaceutical-industry">Summary: Transitioning from SAS to R in the Pharmaceutical Industry</h2>
-<p>Over the past two years, there has been a significant shift in the pharmaceutical industry from SAS to R, driven by the rising costs of SAS licenses and the influx of new talent trained in R and other open-source tools. Despite these trends, the industry’s conservative nature, particularly in a highly regulated environment, often results in a reluctance to change well-established practices.</p>
-<p>As of 2024, this transition is well underway, with several companies already setting timelines for a complete migration to R. This includes replicating legacy SAS code in R for ongoing and long-term studies, as well as opting not to renew SAS licenses. While some SAS programmers find the transition to R more intuitive, others may face significant challenges.</p>
-</section>
-<section id="supporting-sas-programmers-in-transitioning-to-r" class="level2">
-<h2 class="anchored" data-anchor-id="supporting-sas-programmers-in-transitioning-to-r">Supporting SAS Programmers in Transitioning to R</h2>
-<p>To facilitate the learning process for SAS programmers, various strategies can be employed:</p>
-<section id="traditional-training-and-mentorship" class="level3">
-<h3 class="anchored" data-anchor-id="traditional-training-and-mentorship">Traditional Training and Mentorship</h3>
-<p>Programs such as Posit Academy and mentoring from experienced R programmers are essential. Large organizations often establish Centers of Excellence, where a designated “R floating buddy” mentors SAS programmers throughout the various stages of learning R. This mentorship should be conducted with patience and empathy, recognizing the challenges of adapting to a new programming language with different principles and syntax.</p>
-</section>
-<section id="strategic-learning-approaches" class="level3">
-<h3 class="anchored" data-anchor-id="strategic-learning-approaches">Strategic Learning Approaches</h3>
+<section id="modern-sces" class="level1">
+<h1>Modern SCEs</h1>
+<p>Chair: James Black</p>
+<p>See also: <a href="../../../docs/summit/posts/2023-sce.html">2023 Discussion</a></p>
+<section id="objectively-track-migrationslanguage-use-in-studies" class="level2">
+<h2 class="anchored" data-anchor-id="objectively-track-migrationslanguage-use-in-studies">Objectively track migrations/language use in studies?</h2>
 <ul>
-<li><strong>Address Key Pain Points</strong>: Focus on demonstrating how specific challenges are effectively resolved with R, highlighting the value of the R-based solution, and celebrating small wins to foster continued learning.</li>
-<li><strong>Simplify the Learning Ecosystem</strong>: Introduce a simple set of R packages, such as the tidyverse, before gradually introducing more advanced concepts. Avoid overwhelming learners with multiple equivalent approaches.</li>
-<li><strong>Gradual Progression</strong>: Start with basic concepts and gradually introduce more advanced topics like version control, beginning with individual contributions and progressing to collaborative work.</li>
+<li>Most companies are using Github or Gitlab for study code - if we know where all the repos are, can we scan them via the API to track things like which studies are using R, Python or still on SAS?</li>
+<li><strong>Key Questions:</strong>
+<ul>
+<li>What code should be scanned? Look for files present? <code>.sas</code>, <code>.R</code>, <code>.py</code>, <code>.sql</code>, etc.? Is it more accurate than inbuilt language detection present in API endpoints?</li>
+<li>Should the focus be on studying all code written or only focus on study code (e.g.&nbsp;limit scope to org that holds studies)?</li>
+<li>Is there an API endpoint that can indicate which repository is being used?</li>
+</ul></li>
 </ul>
 </section>
-</section>
-<section id="managing-the-transition" class="level2">
-<h2 class="anchored" data-anchor-id="managing-the-transition">Managing the Transition</h2>
-<p>The successful shift from SAS to R requires active management by senior leadership, including clear directives, timelines, and ongoing support. It is crucial to allocate time for learning while maintaining productivity on ongoing projects.</p>
-</section>
-<section id="action-items" class="level2">
-<h2 class="anchored" data-anchor-id="action-items">Action Items</h2>
-<p>To support this transition, the following resources should be developed:</p>
+<section id="can-we-understand-what-packages-are-being-used-in-studies" class="level2">
+<h2 class="anchored" data-anchor-id="can-we-understand-what-packages-are-being-used-in-studies">Can we understand what packages are being used in studies?</h2>
 <ul>
-<li><strong>Cheat Sheets</strong>: Create reference guides with common code examples translated from SAS to R.</li>
-<li><strong>Cross-Tool Comparison</strong>: Develop a Comparative Analysis of Methods and Implementations in SAS, R, and Python (CAMIS) to help programmers understand the default parameters and methods used in each tool.</li>
+<li><strong>Idea:</strong>
+<ul>
+<li>The Posit Package Manager API doesn’t reliably say what validated R packages are used in each study, but as <code>renv</code> is used more, can we scan the <code>renv.lock</code> files to see what packages are being used?</li>
+</ul></li>
+<li><strong>Purpose:</strong>
+<ul>
+<li>This helps validation teams, our teams working on R packages, as well as help flag if we need to identify who used a specific version of a specific package in a study.</li>
+<li>Where packages are ‘pre-baked’ into containers to speed up ‘time to pulling data’, want to keep that as lean as possible using metrics like this.</li>
+</ul></li>
 </ul>
-<p>This transition will not happen organically; it requires deliberate management and a structured approach to ensure successful adoption of R across the industry.</p>
+</section>
+<section id="understanding-container-use" class="level2">
+<h2 class="anchored" data-anchor-id="understanding-container-use">Understanding container use</h2>
+<ul>
+<li><strong>Challenges:</strong>
+<ul>
+<li>How do we understand uptake of managed images, and who is using old images?</li>
+<li>Need for a strategy to manage container upgrades effectively.</li>
+<li>Actively understand patterns of image use across your SCE</li>
+<li>Look at patterns that should be dealt with - e.g.&nbsp;large numbers of idle interactive containers clogging worker nodes</li>
+</ul></li>
+<li><strong>Idea:</strong>
+<ul>
+<li>Pull k8’s logs to get list of all active containers by person over time</li>
+</ul></li>
+</ul>
+</section>
+<section id="keeping-connect-lean" class="level2">
+<h2 class="anchored" data-anchor-id="keeping-connect-lean">Keeping Connect lean</h2>
+<ul>
+<li><strong>Idea:</strong>
+<ul>
+<li>Roche had an example where &gt;500 broken items, and &gt;500 items not touched in more than a year were on the server</li>
+<li>Use Connect data (the postgres database as the API is very slow) to remove content</li>
+</ul></li>
+<li><strong>Purpose:</strong>
+<ul>
+<li>Remove potentially GBs of un-used data on the Connect server, and also enforce retention rules</li>
+</ul></li>
+</ul>
+</section>
+<section id="general-notes" class="level2">
+<h2 class="anchored" data-anchor-id="general-notes">General notes</h2>
+<ul>
+<li>Shift continues to data being outside of the SCE</li>
+<li>Some companies moved to ‘iterate anywhere - final batch runs matter’ stance. Some still consider every activity requiring validation.</li>
+<li>Discussion highlighted a split on whether internet access is blocked - in some companies there is no air gap, in ohers there is, particularly on ‘validated batch runs’</li>
+<li>singularity compresses containers better</li>
+<li>big celebrations that now we do not need to rebuild containers each time workbench is updated!!</li>
+<li>Provenance is an audit/validation requirement</li>
+<li>Explore the potential use of common tools to data engineering that are absent in clinical reporting (e.g.&nbsp;dbt, airflow, prefect)</li>
+</ul>
+</section>
+<section id="action-items-and-questions" class="level2">
+<h2 class="anchored" data-anchor-id="action-items-and-questions">Action Items and Questions</h2>
+<ul>
+<li><strong>Action Item:</strong>
+<ul>
+<li>White paper with Mark Bynens on the SCE.</li>
+<li>In white paper, clarify what the SCE is and how to handle program environments and data integration more effectively.</li>
+</ul></li>
+</ul>
+</section>
+<section id="references" class="level2">
+<h2 class="anchored" data-anchor-id="references">References</h2>
+<ul>
+<li>James’ posit::conf talk: <a href="https://epijim.uk/talk/giving-your-scientific-computing-environment-sce-a-voice/">epijim.uk/talk/giving-your-scientific-computing-environment-sce-a-voice</a></li>
+<li>Alanah Jonas from GSK may have a relevant talk later in the year at PHUSE EU 2024</li>
+</ul>
 
 
 </section>
@@ -1388,58 +1438,48 @@
 
  ]]></description>
   <category>2024</category>
-  <category>OS</category>
-  <category>Change management</category>
-  <guid>https://rinpharma.com/docs/summit/posts/2024-change-mgt.html</guid>
+  <category>SCE</category>
+  <guid>https://rinpharma.com/docs/summit/posts/2024-sce.html</guid>
   <pubDate>Sun, 11 Aug 2024 00:00:00 GMT</pubDate>
 </item>
 <item>
-  <title>Sharing R code without sharing R code (2024)</title>
-  <dc:creator>Rohan Parmar</dc:creator>
-  <dc:creator>Min Lee</dc:creator>
-  <link>https://rinpharma.com/docs/summit/posts/2024-rproducts.html</link>
+  <title>Can we validate shiny apps (2024)?</title>
+  <dc:creator>Devin Pastoor</dc:creator>
+  <dc:creator>Ellis Hughes</dc:creator>
+  <link>https://rinpharma.com/docs/summit/posts/2024-shiny-validation.html</link>
   <description><![CDATA[ 
 
 
 
 
 
-<section id="sharing-r-code-without-sharing-r-code" class="level1">
-<h1>Sharing R code without sharing R code</h1>
-<p>Chairs: Rohan Parmar and Min Lee</p>
-<section id="proposal" class="level2">
-<h2 class="anchored" data-anchor-id="proposal">Proposal</h2>
-<p>You created a small shiny application for your colleagues in a small team (2-5 people), that application is now getting extensive usage with more than 20, 30 or even 300 users. How do you go about scaling up your application? We want to hear from other users’ experience in creating long lived R based workflows. This can be anything from small snippets of code that started off as scripts that can be sequestered into R packages that are idiomatic to commonly used R interfaces to cater to a wider audience. Shiny apps that are doing computationally heavy tasks with multiple users that require you to think about scalability, fault tolerance, and complexity.</p>
-</section>
-<section id="expected-impact" class="level2">
-<h2 class="anchored" data-anchor-id="expected-impact">Expected impact</h2>
-<p>Sharing how others have made their R code into something that is much more user friendly or easier to contribute to. Code that readily interfaces with prior frameworks like tidyverse or scales easily. Other R users can navigate the trade-offs around consistency and scalability. Make informed decisions when writing R code taking into account future necessities such as validation requirements or maintainability.</p>
-<p><a href="https://github.com/rinpharma/rinpharma-summit-2024/discussions/16">Productionalizing R code · rinpharma rinpharma-summit-2024 · Discussion #16</a></p>
-<p>In the discussion, it was noted this was a common problem where an app grows into something bigger organically, and Nitesh flagged some connection to the topic of wanting to share R functions without sharing the R code.</p>
+<section id="validate-shiny-apps" class="level1">
+<h1>Validate Shiny Apps?</h1>
+<p>Chairs: Devin Pastoor and Ellis Hughes</p>
+<p>See also: <a href="../../../docs/summit/posts/2023-shiny-validation.html">2023 Discussion</a></p>
 <div class="callout callout-style-default callout-warning callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Warning
+<span class="screen-reader-only">Warning</span>Missing notes
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Additional notes are not available for this roundtable.</p>
+<p>Notes are not available for this roundtable.</p>
 </div>
 </div>
 
 
-</section>
 </section>
 
  ]]></description>
   <category>2024</category>
-  <category>OS</category>
   <category>R</category>
-  <category>Products</category>
-  <guid>https://rinpharma.com/docs/summit/posts/2024-rproducts.html</guid>
+  <category>Validation</category>
+  <category>Shiny</category>
+  <guid>https://rinpharma.com/docs/summit/posts/2024-shiny-validation.html</guid>
   <pubDate>Sun, 11 Aug 2024 00:00:00 GMT</pubDate>
 </item>
 </channel>
